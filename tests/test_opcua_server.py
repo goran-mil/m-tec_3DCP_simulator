@@ -127,3 +127,33 @@ async def test_ui_change_visible_to_client(sim, client):
     await asyncio.sleep(0.2)
     assert await (await node(client, "emergency_stop_ok")).read_value() is False
     assert await (await node(client, "error_no")).read_value() == 9
+
+
+async def test_headless_run_serves_and_stops_on_cancel():
+    """--no-ui path: server runs until the task is cancelled (Ctrl+C), then stops."""
+    from simulator.__main__ import run_headless
+
+    cfg = Config()
+    cfg.opcua.bind_host = "127.0.0.1"
+    cfg.opcua.advertised_host = "127.0.0.1"
+    cfg.opcua.port = free_port()
+    cfg.simulation.tick_s = 0.05
+    task = asyncio.create_task(run_headless(MixerOpcUaServer(cfg, MixerModel(cfg))))
+    try:
+        for _ in range(50):  # wait for the server to listen
+            await asyncio.sleep(0.1)
+            try:
+                async with Client(cfg.endpoint_url, timeout=5) as c:
+                    assert await (await node(c, "Remote_connected")).read_value() is True
+                    break
+            except OSError:
+                continue
+        else:
+            pytest.fail("headless server did not start")
+    finally:
+        task.cancel()
+        with pytest.raises(asyncio.CancelledError):
+            await task
+    with pytest.raises(OSError):  # port closed after stop
+        async with Client(cfg.endpoint_url, timeout=2):
+            pass

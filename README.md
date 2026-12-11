@@ -31,8 +31,14 @@ cd m-tec_3DCP_simulator
 deploy\run.bat
 ```
 
-Both start the same thing: `python -m simulator [--config config.yaml]`.
+Both start the same thing: `python -m simulator [--config config.yaml] [--no-ui]`.
 Open the web UI at `http://<simulator-ip>:8080`. Stop with **Ctrl+C**.
+
+`--no-ui` runs only the OPC UA server and the simulation, without the web UI
+(port 8080 stays closed, NiceGUI is not loaded). The simulator starts in the
+mode set by `simulation.start_in_auto_mode` and in the healthy state; without the
+UI, alarms and manual values can't be set. The options also pass through the
+start helpers, e.g. `deploy/run.sh --no-ui` or `deploy\run.bat --no-ui`.
 
 Manual install, if you prefer:
 
@@ -198,7 +204,7 @@ every alarm scenario and reset, manual mode.
 
 ```
 simulator/
-  __main__.py      python -m simulator: starts OPC UA server + web UI
+  __main__.py      python -m simulator: starts OPC UA server + web UI (--no-ui: server only)
   tags.py          the tag table (single source of truth)
   opcua_server.py  address space from tags.py, client writes -> model
   model.py         auto-mode logic, alarm scenarios, error numbers
