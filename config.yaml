@@ -1,0 +1,37 @@
+# m-tec duo-mix 3DCP+ simulator configuration.
+# Every key is optional; missing keys use the defaults in simulator/config.py.
+# Use another file with:  python -m simulator --config my-config.yaml
+
+opcua:
+  bind_host: 0.0.0.0          # interface to listen on (0.0.0.0 = all)
+  port: 4840
+  # Address put into the advertised endpoint URL. Must be the IP the PLC
+  # connects to (real mixer: 10.129.4.73). For a laptop test, use the
+  # laptop's IP or 127.0.0.1.
+  advertised_host: 10.129.4.73
+  server_name: m-tec duo-mix 3DCP+ simulator
+
+web:
+  host: 0.0.0.0
+  port: 8080
+
+simulation:
+  tick_s: 0.1                  # simulation step / OPC UA update interval
+  start_in_auto_mode: true
+  livebit_half_period_s: 1.0   # Livebit2extern: 1 s high, 1 s low
+  heartbeat_timeout_s: 5.0     # Livebit2machine supervision (auto mode)
+  timeout_opc_active_value: true   # value of TimeoutOPC during a heartbeat timeout (see README)
+
+scaling:
+  mixingpump_raw_max: 65535    # set_value / actual_value_mixingpump range 0..max
+  mixingpump_ramp_s: 3.0       # ramp time 0 -> max
+  pressure_bar_at_max_speed: 25.0
+  water_flow_max: 4000.0       # l/h (= 100 % control valve)
+  water_flow_noise: 5.0        # +/- l/h
+  water_temp_c: 15.0
+  material_temp_c: 20.0
+  material_temp_rise_running_c: 3.0
+  temp_drift_per_s: 0.05
+
+data_dir: data                 # log files (relative to the repo root)
+log_level: INFO

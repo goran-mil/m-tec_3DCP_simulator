@@ -1,0 +1,5 @@
+# Runtime dependencies (pure Python / prebuilt wheels for Raspberry Pi and Windows).
+# Python 3.11+.
+asyncua==2.2.0
+nicegui==4.2.0
+PyYAML==6.0.4

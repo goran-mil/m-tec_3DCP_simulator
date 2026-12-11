@@ -1,0 +1,34 @@
+# Supplier documentation (not redistributed in this repo)
+sourceDocuments/
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+build/
+dist/
+
+# Simulator runtime output (logs/state, see data_dir in config.yaml)
+data/
+*.log
+
+# NiceGUI local storage
+.nicegui/
+
+# Editors / OS
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Office lock files
+~$*

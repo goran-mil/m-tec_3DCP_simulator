@@ -1,0 +1,24 @@
+# systemd unit for the m-tec duo-mix 3DCP+ simulator (Linux, optional autostart).
+#
+# Install (adjust User and the paths if the repo is not in /home/pi):
+#   sudo cp deploy/mtec-simulator.service /etc/systemd/system/
+#   sudo systemctl daemon-reload
+#   sudo systemctl enable --now mtec-simulator
+# Logs:  journalctl -u mtec-simulator -f     (also data/simulator.log)
+# Run deploy/run.sh once by hand first, so the venv exists.
+
+[Unit]
+Description=m-tec duo-mix 3DCP+ OPC UA simulator
+Wants=network-online.target
+After=network-online.target
+
+[Service]
+Type=simple
+User=pi
+WorkingDirectory=/home/pi/m-tec_3DCP_simulator
+ExecStart=/home/pi/m-tec_3DCP_simulator/.venv/bin/python -m simulator
+Restart=on-failure
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target
