@@ -54,6 +54,14 @@ class ScalingConfig:
     material_temp_c: float = 20.0
     material_temp_rise_running_c: float = 3.0  # extra material temp while running
     temp_drift_per_s: float = 0.05  # max drift step (°C per second)
+    reverse_speed_pct: float = 30.0  # mixing pump speed when running in reverse
+    # Pump hopper (wet material) between mixer and mixing pump, in % full
+    hopper_fill_pct_per_s: float = 8.0  # while the mixer runs
+    hopper_draw_pct_per_s: float = 4.0  # while the pump runs forward at full speed
+    wet_probe_level_pct: float = 70.0  # wet material probe loaded at/above this level
+    # Local mode (control panel)
+    local_water_setpoint: float = 1000.0  # l/h at start, changed with the water +/- buttons
+    water_setpoint_step: float = 10.0  # l/h per press of water + or -
 
 
 @dataclass

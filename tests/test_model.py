@@ -74,7 +74,7 @@ def test_start_and_stop_by_remote_start():
     assert m.values["actual_value_mixingpump"] == 30000
     assert m.values["actual_value_pressure"] > 0
     assert 290 <= m.values["actual_value_water_flow"] <= 310
-    assert m.values["state_wetmaterialprobe"]
+    assert m.hopper_level > 0  # mixer filling the pump hopper
     assert m.values["runtime_mp_motor"] > 0
 
     m.client_write("Remote_start", False)
@@ -136,6 +136,11 @@ def test_alarm_scenario_and_reset(scenario):
     clock.run(0.2)
     assert not m.values["error"] and m.values["error_no"] == 0
     assert m.values["last_errors"] == scenario.error_no
+    if scenario.key == "emergency_stop":
+        # e-stop drops the self-retaining relay: machine must be switched on again
+        assert not m.values["state_machine_on"] and not m.values["Ready_for_operation"]
+        assert m.panel_on()
+        clock.run(0.2)
     assert m.values["Ready_for_operation"]
 
 
@@ -201,3 +206,198 @@ def test_uint_clamped():
     assert m.values["set_value_mixingpump"] == 65535
     m.set_from_ui("set_value_mixingpump", -5)
     assert m.values["set_value_mixingpump"] == 0
+
+
+# --- wet material probe / pump hopper ----------------------------------------
+def test_mixer_stops_when_hopper_full_and_restarts_after_delay():
+    m = make_model()
+    clock = Clock(m)
+    m.set_from_ui("delay_time_wet_material_probe_statically", 2)
+    start(m, clock, speed=30000)
+    for _ in range(300):  # mixer fills faster than the pump empties: < 30 s
+        clock.run(0.1)
+        if m.values["state_wetmaterialprobe"]:
+            break
+    assert m.values["state_wetmaterialprobe"] and m.values["state_light_wetmaterialprobe"]
+    assert not m.values["aut_mixer"] and not m.values["aut_waterpump"]
+    assert m.values["state_light_mixer"]  # mixer function still on
+    assert m.values["aut_mixingpump_fc"]  # pump keeps running
+
+    # pump empties the hopper below the probe, mixer restarts after the delay
+    while m.values["state_wetmaterialprobe"]:
+        clock.run(0.1)
+    clock.run(1)
+    assert not m.values["aut_mixer"]
+    clock.run(1.2)
+    assert m.values["aut_mixer"] and m.values["aut_solenoid_valve"]
+
+
+def test_water_control_disable_keeps_water_off():
+    m = make_model()
+    clock = Clock(m)
+    m.client_write("water_control_disable", True)
+    start(m, clock)
+    assert m.values["aut_mixer"] and not m.values["aut_waterpump"] and not m.values["aut_solenoid_valve"]
+
+
+# --- control panel (local mode) -------------------------------------------------
+def local_model():
+    m = make_model()
+    clock = Clock(m)
+    assert m.panel_set_local(True)
+    clock.run(0.2)
+    assert m.values["state_loc_remote"] and m.values["state_remote_start_local"]
+    assert not m.values["Ready_for_operation"]
+    return m, clock
+
+
+def test_panel_pump_forward_with_potentiometer():
+    m, clock = local_model()
+    m.panel_set_dial(50)
+    assert m.values["dial_value_mixingpump"] == 5000
+    m.panel_press("pump_fwd")
+    clock.run(0.1)
+    assert m.values["button_mixing_pump_fwd"]  # pressed
+    assert m.values["state_fc_fwd"] and m.values["state_light_fc_fwd"] and m.values["aut_mixingpump_fc"]
+    clock.run(3)
+    assert not m.values["button_mixing_pump_fwd"]  # released
+    assert m.values["actual_value_mixingpump"] == pytest.approx(65535 / 2, abs=1)
+    assert m.values["actual_value_pressure"] > 0
+
+    m.panel_press("pump_fwd")  # second press: off
+    clock.run(0.2)
+    assert not m.values["aut_mixingpump_fc"] and not m.values["state_light_fc_fwd"]
+
+
+def test_panel_pump_reverse_and_switch_direction():
+    m, clock = local_model()
+    m.panel_press("pump_rwd")
+    clock.run(0.2)
+    assert m.values["state_fc_rwd"] and m.values["state_light_fc_rwd"] and not m.values["state_fc_fwd"]
+    m.panel_press("pump_fwd")
+    clock.run(0.2)
+    assert m.values["state_fc_fwd"] and not m.values["state_fc_rwd"]
+
+
+def test_panel_pump_on_mains_runs_full_speed():
+    m, clock = local_model()
+    m.panel_set_fc(False)
+    clock.run(0.1)
+    m.panel_press("pump_fwd")
+    clock.run(4)
+    assert m.values["aut_mixingpump_net"] and not m.values["aut_mixingpump_fc"]
+    assert not m.values["state_fc_fwd"] and m.values["state_light_fc_fwd"]
+    assert m.values["actual_value_mixingpump"] == 65535
+
+
+def test_panel_mixer_water_pump_and_valve():
+    m, clock = local_model()
+    m.panel_press("mixer")
+    clock.run(0.2)
+    assert m.values["aut_mixer"] and m.values["state_light_mixer"]
+    assert m.values["aut_waterpump"] and m.values["aut_solenoid_valve"]
+    assert 990 <= m.values["actual_value_water_flow"] <= 1010  # local water set value
+    m.panel_press("mixer")
+    clock.run(0.2)
+    assert not m.values["aut_mixer"] and not m.values["aut_waterpump"]
+
+    m.panel_press("waterpump")
+    clock.run(0.2)
+    assert m.values["aut_waterpump"] and m.values["state_light_waterpump"] and not m.values["aut_solenoid_valve"]
+    m.panel_press("valve")
+    clock.run(0.2)
+    assert m.values["aut_solenoid_valve"] and m.values["state_light_solenoidvalve"]
+
+
+def test_panel_water_setpoint_buttons_and_display():
+    m, clock = local_model()
+    assert m.display_text() == "0"
+    m.panel_press("water_up")
+    m.panel_press("water_up")
+    m.panel_press("water_down")
+    clock.run(0.2)
+    assert m.local_water_setpoint == 1010
+    assert m.values["state_light_waterset_on"]
+    assert m.display_text() == "1010"
+    clock.run(3.5)
+    assert not m.values["state_light_waterset_on"]
+    assert m.display_text() == "0"
+
+
+def test_panel_buttons_do_nothing_in_remote_mode():
+    m = make_model()
+    clock = Clock(m)
+    clock.run(0.2)
+    assert m.display_text() == "6"  # ready, waiting for release from remote
+    m.panel_press("pump_fwd")
+    m.panel_press("mixer")
+    clock.run(0.2)
+    assert m.values["button_mixing_pump_fwd"] and m.values["button_mixer"]  # reported
+    assert not m.values["aut_mixingpump_fc"] and not m.values["aut_mixer"]
+
+
+def test_panel_switching_to_remote_stops_local_drives():
+    m, clock = local_model()
+    m.panel_press("pump_fwd")
+    m.panel_press("mixer")
+    clock.run(0.2)
+    assert m.values["aut_mixingpump_fc"]
+    m.panel_set_local(False)
+    clock.run(0.2)
+    assert not m.values["aut_mixingpump_fc"] and not m.values["aut_mixer"]
+    assert m.values["Ready_for_operation"]
+
+
+def test_panel_off_and_on():
+    m, clock = local_model()
+    m.panel_press("pump_fwd")
+    clock.run(0.2)
+    assert m.panel_off()
+    clock.run(0.2)
+    assert not m.values["state_machine_on"] and not m.values["aut_mixingpump_fc"]
+    assert m.display_text() == ""
+    m.panel_press("pump_fwd")  # ignored while off
+    clock.run(0.2)
+    assert not m.values["aut_mixingpump_fc"]
+    assert m.panel_on()
+    clock.run(0.2)
+    assert m.values["state_machine_on"] and m.values["state_relay_lock_on"]
+    assert not m.values["aut_mixingpump_fc"]  # functions do not come back by themselves
+
+
+def test_panel_on_refused_while_cause_present_and_acknowledges_error():
+    m, clock = local_model()
+    m.trigger("fc_error")
+    clock.run(0.2)
+    assert m.display_text() == "5"
+    assert not m.panel_on()
+    m.clear("fc_error")
+    assert m.panel_on()  # acknowledges the error
+    clock.run(0.2)
+    assert not m.values["error"] and m.values["state_remote_start_local"]
+
+
+def test_estop_switches_machine_off():
+    m, clock = local_model()
+    m.panel_press("mixer")
+    clock.run(0.2)
+    m.trigger("emergency_stop")
+    clock.run(0.2)
+    assert not m.values["state_machine_on"] and not m.values["aut_mixer"]
+    assert m.display_text() == "9"
+
+
+def test_heartbeat_not_supervised_in_local_mode():
+    m, clock = local_model()
+    m.client_count = 1
+    clock.plc_heartbeat = False
+    clock.run(10)
+    assert not m.values["error"]
+
+
+def test_panel_ignored_in_manual_mode():
+    m = make_model(auto=False)
+    assert not m.panel_press("pump_fwd")
+    assert not m.panel_set_local(True)
+    assert not m.panel_on()
+    assert not m.values["button_mixing_pump_fwd"] and not m.values["state_loc_remote"]

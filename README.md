@@ -84,6 +84,8 @@ Access for OPC UA clients:
 
 ## Web UI
 
+- **Control panel** (top): looks like the machine's control panel, see
+  [Control panel](#control-panel-local-operation) below.
 - Header: warning about the shared IP, endpoint URL, number of connected
   clients, PLC heartbeat (`Livebit2machine` alive / missing), `Livebit2extern`,
   error state.
@@ -110,23 +112,66 @@ drives off).
 - Start state is "healthy": e-stop ok, safety circuits closed, circuit breakers
   ok, water pressure ok, machine on, relay lock on, remote selected
   (`state_loc_remote` = FALSE), FC selected, remote control connected.
-- `Ready_for_operation` = machine on AND remote AND no error AND safety ok.
-  `state_remote_start_local` = the same in local mode.
-- `Remote_start` TRUE while ready: mixing pump (FC), mixer, water pump and
-  solenoid valve run (`aut_*`, `state_fc_fwd`, lights). `Remote_start` FALSE
-  stops them; if `state_reverse_running` = 1 the pump runs in reverse for
-  `running_time_reverse` seconds. `Remote_start` is level-triggered: if it is
-  still TRUE after a reset, the mixer starts again.
-- While running: `actual_value_mixingpump` ramps to `set_value_mixingpump`;
-  `actual_value_water_flow` follows `set_value_water_flow` with small noise
-  (0 if `water_control_disable`); pressure is proportional to pump speed;
-  control valve % follows flow; temperatures drift slowly; wet material probe
-  is loaded; runtime counters (hours) count up.
-- **Heartbeat watch:** while a client is connected (or the drives run), if
-  `Livebit2machine` does not change for `heartbeat_timeout_s` (5 s), the
-  simulator sets `TimeoutOPC`, error 8 and stops the drives. Note: starting the
-  mixer from the UI without a PLC therefore stops after 5 s unless you toggle
-  `Livebit2machine` by hand or use manual mode.
+- `Ready_for_operation` = machine on AND remote selected AND remote control
+  connected AND no error AND safety ok. `state_remote_start_local` = machine on
+  AND local selected AND no error AND safety ok.
+- `Remote_start` TRUE while ready: the mixing pump runs forward (FC, or mains
+  if selected) and the mixer runs in automatic (see *pump hopper* below).
+  `Remote_start` FALSE stops them; if `state_reverse_running` = 1 the pump runs
+  in reverse for `running_time_reverse` seconds. `Remote_start` is
+  level-triggered: if it is still TRUE after a reset, the machine starts again.
+- **Pump hopper and wet material probe:** the mixer fills the pump hopper, the
+  pump empties it (faster at higher speed). When the level reaches the probe
+  (`wet_probe_level_pct`, 70 %) the probe is loaded and the mixer, water pump and
+  solenoid valve stop; the pump keeps running. When the probe is free again, the
+  mixer restarts after the delay (`delay_time_wet_material_probe_statically`,
+  or the dynamic delay if `state_delay_time_wet_material_probe` = 1: the set time
+  at standstill, 0 s at full speed). `state_light_mixer` shows the mixer
+  function is on; `aut_mixer` shows the mixer motor actually runs.
+- While running: `actual_value_mixingpump` ramps to its target (remote:
+  `set_value_mixingpump`; local: potentiometer; mains: full speed; reverse:
+  `reverse_speed_pct`); water flows while the solenoid valve is open (remote:
+  `set_value_water_flow`, local: panel water set value, small noise; no water
+  with the mixer if `water_control_disable`); pressure is proportional to
+  forward speed (low when the hopper is empty, 0 in reverse); control valve %
+  follows flow; temperatures drift slowly; runtime counters (hours) count up.
+- **Heartbeat watch** (remote mode only): while a client is connected (or the
+  PLC runs the machine), if `Livebit2machine` does not change for
+  `heartbeat_timeout_s` (5 s), the simulator sets `TimeoutOPC`, error 8 and
+  stops the drives. Note: starting via `Remote_start` from the UI without a PLC
+  therefore stops after 5 s; use the control panel in local mode instead.
+- An emergency stop also switches the machine off (self-retaining relay
+  drops): after reset, press **On** on the panel (or *Restore healthy state*).
+
+### Control panel (local operation)
+
+The panel at the top of the web UI simulates the machine's own control panel.
+Its elements come from the wiring diagram and the operating instructions; the
+**layout and the exact behaviour are a best guess**, not an m-tec spec. The
+panel only works in auto mode (greyed out in manual mode).
+
+| Element | Simulated behaviour | Tags |
+|---------|--------------------|------|
+| Display (4 digits) | error number; `6` = ready, waiting for release from remote; water set value for 3 s after −/+; water flow while water runs; `0` otherwise; blank when off | – |
+| On / Off (dual push button) + lamp *Control ON* | On switches the machine on and acknowledges a latched error; refused while an error cause is present. Off stops everything. | `state_machine_on`, `state_relay_lock_on` |
+| Emergency stop | Same as the e-stop alarm scenario; click again to release | `emergency_stop_ok` |
+| Selector local / remote | Changing it stops all drives | `state_loc_remote` |
+| Selector FC / mains | Mixing pump on frequency converter (speed from set value / potentiometer) or mains (full speed); changing it stops all drives | `state_mp_fc_net` |
+| Mixing pump forward / reverse | Toggles the pump on/off in that direction (local mode) | `button_mixing_pump_fwd/rwd`, `state_light_fc_fwd/rwd` |
+| Potentiometer | Pump speed in local mode, 0–100 % = 0–10000 | `dial_value_mixingpump` |
+| Mixer | Toggles mixer automatic (mixer + water on wet probe demand) | `button_mixer`, `state_light_mixer` |
+| Water pump | Toggles the water pump alone (e.g. cleaning) | `button_waterpump`, `state_light_waterpump` |
+| Water flow (solenoid valve) | Toggles the solenoid valve alone | `button_solenoid_valve`, `state_light_solenoidvalve` |
+| Water set value −/+ | Changes the local water set value by `water_setpoint_step`; lamp + display show it for 3 s | `button_value_water_down/up`, `state_light_waterset_on` |
+| Wet material probe lamp | Probe loaded | `state_light_wetmaterialprobe` |
+
+Each clicked button reads TRUE in its `button_*` tag for 0.3 s (also in
+remote mode, where the button has no other effect). The *Machine* box shows the
+hopper level, pump speed, hose pressure and water flow.
+
+Not simulated (no OPC UA tags or unclear): main switch, switch "Cleaning",
+switch probe "ON/OFF", the two-hand start (on + mixer within 0.5 s) used while
+setting the consistency, a pump-held-by-button (jog) mode.
 
 Alarm scenarios and error numbers (`error_no`):
 
@@ -184,7 +229,10 @@ can be given with `--config`. Every key is optional (defaults in
 | `simulation.start_in_auto_mode` | `true` | mode after start |
 | `simulation.heartbeat_timeout_s` | `5.0` | Livebit2machine supervision |
 | `simulation.timeout_opc_active_value` | `true` | value of TimeoutOPC during a timeout |
-| `scaling.*` | | pump raw range and ramp, pressure, water flow, temperatures |
+| `scaling.*` | | pump raw range and ramp, reverse speed, pressure, water flow, temperatures |
+| `scaling.hopper_fill_pct_per_s` / `hopper_draw_pct_per_s` | `8` / `4` | pump hopper: filled by the mixer, emptied by the pump at full speed |
+| `scaling.wet_probe_level_pct` | `70` | hopper level where the wet material probe is loaded |
+| `scaling.local_water_setpoint` / `water_setpoint_step` | `1000` / `10` | local mode water set value (l/h) and −/+ step |
 | `data_dir` | `data` | log folder (`simulator.log`, UTF-8, rotating) |
 
 ## Tests
@@ -198,7 +246,8 @@ Covered: all 97 nodes with correct names and types (and, if the PLC repo is
 next to this repo, a cross-check against `fbMixerOpcUaClient` that fails when
 the PLC node table changes), PLC-written nodes writable, status nodes
 read-only, live bit, heartbeat timeout, start/stop in auto mode, reverse run,
-every alarm scenario and reset, manual mode.
+every alarm scenario and reset, manual mode, pump hopper / wet probe cycle,
+control panel (on/off, selectors, pump, mixer, water, display).
 
 ## Layout
 
@@ -207,8 +256,9 @@ simulator/
   __main__.py      python -m simulator: starts OPC UA server + web UI (--no-ui: server only)
   tags.py          the tag table (single source of truth)
   opcua_server.py  address space from tags.py, client writes -> model
-  model.py         auto-mode logic, alarm scenarios, error numbers
+  model.py         auto-mode logic, control panel logic, alarm scenarios, error numbers
   ui.py            NiceGUI page
+  panel.py         control panel section of the page
   config.py        config defaults + YAML loading
 config.yaml
 tests/

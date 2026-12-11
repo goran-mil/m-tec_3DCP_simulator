@@ -32,6 +32,12 @@ scaling:
   material_temp_c: 20.0
   material_temp_rise_running_c: 3.0
   temp_drift_per_s: 0.05
+  reverse_speed_pct: 30.0      # mixing pump speed in reverse
+  hopper_fill_pct_per_s: 8.0   # pump hopper fills while the mixer runs (% per s)
+  hopper_draw_pct_per_s: 4.0   # pump empties it at full speed (% per s)
+  wet_probe_level_pct: 70.0    # wet material probe loaded at/above this level
+  local_water_setpoint: 1000.0 # l/h, local mode start value (water +/- buttons)
+  water_setpoint_step: 10.0    # l/h per press of water + or -
 
 data_dir: data                 # log files (relative to the repo root)
 log_level: INFO

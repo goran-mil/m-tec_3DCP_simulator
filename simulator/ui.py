@@ -1,4 +1,4 @@
-"""NiceGUI web UI: live values of every tag, manual set, alarm scenarios."""
+"""NiceGUI web UI: control panel, live values of every tag, manual set, alarm scenarios."""
 
 from __future__ import annotations
 
@@ -9,6 +9,7 @@ from nicegui import ui
 
 from .config import Config
 from .model import SCENARIOS, MixerModel
+from .panel import build_panel
 from .opcua_server import MixerOpcUaServer
 from .tags import BOOL, GROUPS, REAL, TAGS, Tag
 
@@ -40,6 +41,9 @@ def build_ui(config: Config, model: MixerModel, server: MixerOpcUaServer) -> Non
             ui.label(
                 f"Only ONE of simulator and real mixer may be on the PLC network (same IP {config.opcua.advertised_host})!"
             ).classes("bg-amber-500 text-black px-2 py-1 rounded font-bold")
+
+        # --- control panel of the machine (top) --------------------------------
+        build_panel(model, updaters)
 
         # --- status and global controls --------------------------------------
         with ui.row().classes("w-full items-center gap-6"):
