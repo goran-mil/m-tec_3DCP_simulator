@@ -1,0 +1,1037 @@
+[Servers]
+0\Name=m-tec duo-mix 3DCP+ simulator@10.129.4.73
+0\Connected=false
+0\ProjectServerId=0
+0\ServerUrl=opc.tcp://10.129.4.73
+0\Server.ApplicationUri=urn:m-tec:duo-mix-3dcp-simulator
+0\Server.ProductUri=urn:freeopcua.github.io:python:server
+0\Server.ApplicationNameLocale=
+0\Server.ApplicationNameText=m-tec duo-mix 3DCP+ simulator
+0\Server.ApplicationType=2
+0\Server.GatewayServerUri=
+0\Server.DiscoveryProfileUri=
+0\Server.NoOfDiscoveryUrls=1
+0\Server.DiscoveryUrl0=opc.tcp://10.129.4.73
+0\ServerCertificate=@ByteArray()
+0\MessageSecurityMode=1
+0\SecurityPolicy=http://opcfoundation.org/UA/SecurityPolicy#None
+0\NoOfUserIdentityTokens=0
+0\TransportProfileUri=http://opcfoundation.org/UA-Profile/Transport/uatcp-uasc-uabinary
+0\SecurityLevel=0
+0\DisplayName=m-tec duo-mix 3DCP+ simulator@10.129.4.73
+0\ReverseConnect=false
+0\ClientEndpointUrl=
+0\UserTokenType=0
+0\SessionName=urn:labLaptop:UnifiedAutomation:UaExpert
+0\DiscoveryHost=
+0\UserName=
+0\StorePassword=false
+0\CertificateFile=
+0\PrivateKeyFile=
+0\PkiStoreIndex=0
+0\Namespaces\0=http://opcfoundation.org/UA/
+0\Namespaces\1=urn:m-tec:duo-mix-3dcp-simulator
+0\Namespaces\2=CODESYSSPV3/3S/IecVarAccess
+
+[Documents]
+Data%20Access%20View\DocumentType=Data Access View
+Data%20Access%20View\RightTab=false
+Data%20Access%20View\DocumentSettings\headerState=@ByteArray(\0\0\0\xff\0\0\0\0\0\0\0\x1\0\0\0\x1\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\x3\xa9\0\0\0\n\x1\0\x1\0\0\0\0\0\0\0\0\0\0\0\0\0\x64\xff\xff\xff\xff\0\0\0\x84\0\0\0\0\0\0\0\n\0\0\0%\0\0\0\x1\0\0\0\0\0\0\0\x64\0\0\0\x1\0\0\0\0\0\0\0\x64\0\0\0\x1\0\0\0\0\0\0\0\x64\0\0\0\x1\0\0\0\0\0\0\0\x64\0\0\0\x1\0\0\0\0\0\0\0\x64\0\0\0\x1\0\0\0\0\0\0\0\x64\0\0\0\x1\0\0\0\0\0\0\0\x64\0\0\0\x1\0\0\0\0\0\0\0\x64\0\0\0\x1\0\0\0\0\0\0\0\x64\0\0\0\x1\0\0\0\0\0\0\x3\xe8\0\0\0\0\0)
+Data%20Access%20View\DocumentSettings\hexFormatEnabled=false
+Data%20Access%20View\DocumentSettings\SubscriptionSettings\publishingInterval=500
+Data%20Access%20View\DocumentSettings\SubscriptionSettings\lifetimeCount=2400
+Data%20Access%20View\DocumentSettings\SubscriptionSettings\maxKeepAliveCount=10
+Data%20Access%20View\DocumentSettings\SubscriptionSettings\maxNotificationsPerPublish=0
+Data%20Access%20View\DocumentSettings\SubscriptionSettings\priority=0
+Data%20Access%20View\DocumentSettings\SubscriptionSettings\publishingEnabled=true
+Data%20Access%20View\DocumentSettings\Items\000\100\BrowsePath=GVL_OPC/Livebit2DuoMix
+Data%20Access%20View\DocumentSettings\Items\000\100\DisplayName=Livebit2DuoMix
+Data%20Access%20View\DocumentSettings\Items\000\100\EUInfo=
+Data%20Access%20View\DocumentSettings\Items\000\100\ValuePrecision=-1
+Data%20Access%20View\DocumentSettings\Items\000\100\NodeId="ns=2;s=|var|B-Fortis CC-Slim S04.Application.GVL_OPC.Livebit2DuoMix"
+Data%20Access%20View\DocumentSettings\Items\000\100\Status=0
+Data%20Access%20View\DocumentSettings\Items\000\100\MonitoringMode=2
+Data%20Access%20View\DocumentSettings\Items\000\100\MonitoringParameters\DiscardOldest=1
+Data%20Access%20View\DocumentSettings\Items\000\100\MonitoringParameters\QueueSize=1
+Data%20Access%20View\DocumentSettings\Items\000\100\MonitoringParameters\SamplingInterval=500
+ActiveTabIndexLeft=0
+Data%20Access%20View\DocumentSettings\Items\000\101\BrowsePath=GVL_OPC/Livebit2extern
+ActiveTabIndexRight=-1
+Data%20Access%20View\DocumentSettings\Items\000\101\DisplayName=Livebit2extern
+Data%20Access%20View\DocumentSettings\Items\000\101\EUInfo=
+Data%20Access%20View\DocumentSettings\Items\000\101\ValuePrecision=-1
+Data%20Access%20View\DocumentSettings\Items\000\101\NodeId="ns=2;s=|var|B-Fortis CC-Slim S04.Application.GVL_OPC.Livebit2extern"
+Data%20Access%20View\DocumentSettings\Items\000\101\Status=0
+Data%20Access%20View\DocumentSettings\Items\000\101\MonitoringMode=2
+Data%20Access%20View\DocumentSettings\Items\000\101\MonitoringParameters\DiscardOldest=1
+Data%20Access%20View\DocumentSettings\Items\000\101\MonitoringParameters\QueueSize=1
+Data%20Access%20View\DocumentSettings\Items\000\101\MonitoringParameters\SamplingInterval=500
+Data%20Access%20View\DocumentSettings\Items\000\102\BrowsePath=GVL_OPC/Livebit2machine
+Data%20Access%20View\DocumentSettings\Items\000\102\DisplayName=Livebit2machine
+Data%20Access%20View\DocumentSettings\Items\000\102\EUInfo=
+Data%20Access%20View\DocumentSettings\Items\000\102\ValuePrecision=-1
+Data%20Access%20View\DocumentSettings\Items\000\102\NodeId="ns=2;s=|var|B-Fortis CC-Slim S04.Application.GVL_OPC.Livebit2machine"
+Data%20Access%20View\DocumentSettings\Items\000\102\Status=0
+Data%20Access%20View\DocumentSettings\Items\000\102\MonitoringMode=2
+Data%20Access%20View\DocumentSettings\Items\000\102\MonitoringParameters\DiscardOldest=1
+Data%20Access%20View\DocumentSettings\Items\000\102\MonitoringParameters\QueueSize=1
+Data%20Access%20View\DocumentSettings\Items\000\102\MonitoringParameters\SamplingInterval=500
+Data%20Access%20View\DocumentSettings\Items\000\103\BrowsePath=GVL_OPC/Ready_for_operation
+Data%20Access%20View\DocumentSettings\Items\000\103\DisplayName=Ready_for_operation
+Data%20Access%20View\DocumentSettings\Items\000\103\EUInfo=
+Data%20Access%20View\DocumentSettings\Items\000\103\ValuePrecision=-1
+Data%20Access%20View\DocumentSettings\Items\000\103\NodeId="ns=2;s=|var|B-Fortis CC-Slim S04.Application.GVL_OPC.Ready_for_operation"
+Data%20Access%20View\DocumentSettings\Items\000\103\Status=0
+Data%20Access%20View\DocumentSettings\Items\000\103\MonitoringMode=2
+Data%20Access%20View\DocumentSettings\Items\000\103\MonitoringParameters\DiscardOldest=1
+Data%20Access%20View\DocumentSettings\Items\000\103\MonitoringParameters\QueueSize=1
+Data%20Access%20View\DocumentSettings\Items\000\103\MonitoringParameters\SamplingInterval=500
+Data%20Access%20View\DocumentSettings\Items\000\104\BrowsePath=GVL_OPC/Remote_connected
+Data%20Access%20View\DocumentSettings\Items\000\104\DisplayName=Remote_connected
+Data%20Access%20View\DocumentSettings\Items\000\104\EUInfo=
+Data%20Access%20View\DocumentSettings\Items\000\104\ValuePrecision=-1
+Data%20Access%20View\DocumentSettings\Items\000\104\NodeId="ns=2;s=|var|B-Fortis CC-Slim S04.Application.GVL_OPC.Remote_connected"
+Data%20Access%20View\DocumentSettings\Items\000\104\Status=0
+Data%20Access%20View\DocumentSettings\Items\000\104\MonitoringMode=2
+Data%20Access%20View\DocumentSettings\Items\000\104\MonitoringParameters\DiscardOldest=1
+Data%20Access%20View\DocumentSettings\Items\000\104\MonitoringParameters\QueueSize=1
+Data%20Access%20View\DocumentSettings\Items\000\104\MonitoringParameters\SamplingInterval=500
+Data%20Access%20View\DocumentSettings\Items\000\105\BrowsePath=GVL_OPC/Remote_start
+Data%20Access%20View\DocumentSettings\Items\000\105\DisplayName=Remote_start
+Data%20Access%20View\DocumentSettings\Items\000\105\EUInfo=
+Data%20Access%20View\DocumentSettings\Items\000\105\ValuePrecision=-1
+Data%20Access%20View\DocumentSettings\Items\000\105\NodeId="ns=2;s=|var|B-Fortis CC-Slim S04.Application.GVL_OPC.Remote_start"
+Data%20Access%20View\DocumentSettings\Items\000\105\Status=0
+Data%20Access%20View\DocumentSettings\Items\000\105\MonitoringMode=2
+Data%20Access%20View\DocumentSettings\Items\000\105\MonitoringParameters\DiscardOldest=1
+Data%20Access%20View\DocumentSettings\Items\000\105\MonitoringParameters\QueueSize=1
+Data%20Access%20View\DocumentSettings\Items\000\105\MonitoringParameters\SamplingInterval=500
+Data%20Access%20View\DocumentSettings\Items\000\106\BrowsePath=GVL_OPC/TimeoutOPC
+Data%20Access%20View\DocumentSettings\Items\000\106\DisplayName=TimeoutOPC
+Data%20Access%20View\DocumentSettings\Items\000\106\EUInfo=
+Data%20Access%20View\DocumentSettings\Items\000\106\ValuePrecision=-1
+Data%20Access%20View\DocumentSettings\Items\000\106\NodeId="ns=2;s=|var|B-Fortis CC-Slim S04.Application.GVL_OPC.TimeoutOPC"
+Data%20Access%20View\DocumentSettings\Items\000\106\Status=0
+Data%20Access%20View\DocumentSettings\Items\000\106\MonitoringMode=2
+Data%20Access%20View\DocumentSettings\Items\000\106\MonitoringParameters\DiscardOldest=1
+Data%20Access%20View\DocumentSettings\Items\000\106\MonitoringParameters\QueueSize=1
+Data%20Access%20View\DocumentSettings\Items\000\106\MonitoringParameters\SamplingInterval=500
+Data%20Access%20View\DocumentSettings\Items\000\107\BrowsePath=GVL_OPC/actual_value_mat_temp
+Data%20Access%20View\DocumentSettings\Items\000\107\DisplayName=actual_value_mat_temp
+Data%20Access%20View\DocumentSettings\Items\000\107\EUInfo=
+Data%20Access%20View\DocumentSettings\Items\000\107\ValuePrecision=-1
+Data%20Access%20View\DocumentSettings\Items\000\107\NodeId="ns=2;s=|var|B-Fortis CC-Slim S04.Application.GVL_OPC.actual_value_mat_temp"
+Data%20Access%20View\DocumentSettings\Items\000\107\Status=0
+Data%20Access%20View\DocumentSettings\Items\000\107\MonitoringMode=2
+Data%20Access%20View\DocumentSettings\Items\000\107\MonitoringParameters\DiscardOldest=1
+Data%20Access%20View\DocumentSettings\Items\000\107\MonitoringParameters\QueueSize=1
+Data%20Access%20View\DocumentSettings\Items\000\107\MonitoringParameters\SamplingInterval=500
+Data%20Access%20View\DocumentSettings\Items\000\108\BrowsePath=GVL_OPC/actual_value_mixingpump
+Data%20Access%20View\DocumentSettings\Items\000\108\DisplayName=actual_value_mixingpump
+Data%20Access%20View\DocumentSettings\Items\000\108\EUInfo=
+Data%20Access%20View\DocumentSettings\Items\000\108\ValuePrecision=-1
+Data%20Access%20View\DocumentSettings\Items\000\108\NodeId="ns=2;s=|var|B-Fortis CC-Slim S04.Application.GVL_OPC.actual_value_mixingpump"
+Data%20Access%20View\DocumentSettings\Items\000\108\Status=0
+Data%20Access%20View\DocumentSettings\Items\000\108\MonitoringMode=2
+Data%20Access%20View\DocumentSettings\Items\000\108\MonitoringParameters\DiscardOldest=1
+Data%20Access%20View\DocumentSettings\Items\000\108\MonitoringParameters\QueueSize=1
+Data%20Access%20View\DocumentSettings\Items\000\108\MonitoringParameters\SamplingInterval=500
+Data%20Access%20View\DocumentSettings\Items\000\109\BrowsePath=GVL_OPC/actual_value_pressure
+Data%20Access%20View\DocumentSettings\Items\000\109\DisplayName=actual_value_pressure
+Data%20Access%20View\DocumentSettings\Items\000\109\EUInfo=
+Data%20Access%20View\DocumentSettings\Items\000\109\ValuePrecision=-1
+Data%20Access%20View\DocumentSettings\Items\000\109\NodeId="ns=2;s=|var|B-Fortis CC-Slim S04.Application.GVL_OPC.actual_value_pressure"
+Data%20Access%20View\DocumentSettings\Items\000\109\Status=0
+Data%20Access%20View\DocumentSettings\Items\000\109\MonitoringMode=2
+Data%20Access%20View\DocumentSettings\Items\000\109\MonitoringParameters\DiscardOldest=1
+Data%20Access%20View\DocumentSettings\Items\000\109\MonitoringParameters\QueueSize=1
+Data%20Access%20View\DocumentSettings\Items\000\109\MonitoringParameters\SamplingInterval=500
+Data%20Access%20View\DocumentSettings\Items\000\110\BrowsePath=GVL_OPC/actual_value_water_flow
+Data%20Access%20View\DocumentSettings\Items\000\110\DisplayName=actual_value_water_flow
+Data%20Access%20View\DocumentSettings\Items\000\110\EUInfo=
+Data%20Access%20View\DocumentSettings\Items\000\110\ValuePrecision=-1
+Data%20Access%20View\DocumentSettings\Items\000\110\NodeId="ns=2;s=|var|B-Fortis CC-Slim S04.Application.GVL_OPC.actual_value_water_flow"
+Data%20Access%20View\DocumentSettings\Items\000\110\Status=0
+Data%20Access%20View\DocumentSettings\Items\000\110\MonitoringMode=2
+Data%20Access%20View\DocumentSettings\Items\000\110\MonitoringParameters\DiscardOldest=1
+Data%20Access%20View\DocumentSettings\Items\000\110\MonitoringParameters\QueueSize=1
+Data%20Access%20View\DocumentSettings\Items\000\110\MonitoringParameters\SamplingInterval=500
+Data%20Access%20View\DocumentSettings\Items\000\111\BrowsePath=GVL_OPC/actual_value_water_temp
+Data%20Access%20View\DocumentSettings\Items\000\111\DisplayName=actual_value_water_temp
+Data%20Access%20View\DocumentSettings\Items\000\111\EUInfo=
+Data%20Access%20View\DocumentSettings\Items\000\111\ValuePrecision=-1
+Data%20Access%20View\DocumentSettings\Items\000\111\NodeId="ns=2;s=|var|B-Fortis CC-Slim S04.Application.GVL_OPC.actual_value_water_temp"
+Data%20Access%20View\DocumentSettings\Items\000\111\Status=0
+Data%20Access%20View\DocumentSettings\Items\000\111\MonitoringMode=2
+Data%20Access%20View\DocumentSettings\Items\000\111\MonitoringParameters\DiscardOldest=1
+Data%20Access%20View\DocumentSettings\Items\000\111\MonitoringParameters\QueueSize=1
+Data%20Access%20View\DocumentSettings\Items\000\111\MonitoringParameters\SamplingInterval=500
+Data%20Access%20View\DocumentSettings\Items\000\112\BrowsePath=GVL_OPC/actual_value_water_valve
+Data%20Access%20View\DocumentSettings\Items\000\112\DisplayName=actual_value_water_valve
+Data%20Access%20View\DocumentSettings\Items\000\112\EUInfo=
+Data%20Access%20View\DocumentSettings\Items\000\112\ValuePrecision=-1
+Data%20Access%20View\DocumentSettings\Items\000\112\NodeId="ns=2;s=|var|B-Fortis CC-Slim S04.Application.GVL_OPC.actual_value_water_valve"
+Data%20Access%20View\DocumentSettings\Items\000\112\Status=0
+Data%20Access%20View\DocumentSettings\Items\000\112\MonitoringMode=2
+Data%20Access%20View\DocumentSettings\Items\000\112\MonitoringParameters\DiscardOldest=1
+Data%20Access%20View\DocumentSettings\Items\000\112\MonitoringParameters\QueueSize=1
+Data%20Access%20View\DocumentSettings\Items\000\112\MonitoringParameters\SamplingInterval=500
+Data%20Access%20View\DocumentSettings\Items\000\113\BrowsePath=GVL_OPC/aut_mixer
+Data%20Access%20View\DocumentSettings\Items\000\113\DisplayName=aut_mixer
+Data%20Access%20View\DocumentSettings\Items\000\113\EUInfo=
+Data%20Access%20View\DocumentSettings\Items\000\113\ValuePrecision=-1
+Data%20Access%20View\DocumentSettings\Items\000\113\NodeId="ns=2;s=|var|B-Fortis CC-Slim S04.Application.GVL_OPC.aut_mixer"
+Data%20Access%20View\DocumentSettings\Items\000\113\Status=0
+Data%20Access%20View\DocumentSettings\Items\000\113\MonitoringMode=2
+Data%20Access%20View\DocumentSettings\Items\000\113\MonitoringParameters\DiscardOldest=1
+Data%20Access%20View\DocumentSettings\Items\000\113\MonitoringParameters\QueueSize=1
+Data%20Access%20View\DocumentSettings\Items\000\113\MonitoringParameters\SamplingInterval=500
+Data%20Access%20View\DocumentSettings\Items\000\114\BrowsePath=GVL_OPC/aut_mixingpump_fc
+Data%20Access%20View\DocumentSettings\Items\000\114\DisplayName=aut_mixingpump_fc
+Data%20Access%20View\DocumentSettings\Items\000\114\EUInfo=
+Data%20Access%20View\DocumentSettings\Items\000\114\ValuePrecision=-1
+Data%20Access%20View\DocumentSettings\Items\000\114\NodeId="ns=2;s=|var|B-Fortis CC-Slim S04.Application.GVL_OPC.aut_mixingpump_fc"
+Data%20Access%20View\DocumentSettings\Items\000\114\Status=0
+Data%20Access%20View\DocumentSettings\Items\000\114\MonitoringMode=2
+Data%20Access%20View\DocumentSettings\Items\000\114\MonitoringParameters\DiscardOldest=1
+Data%20Access%20View\DocumentSettings\Items\000\114\MonitoringParameters\QueueSize=1
+Data%20Access%20View\DocumentSettings\Items\000\114\MonitoringParameters\SamplingInterval=500
+Data%20Access%20View\DocumentSettings\Items\000\115\BrowsePath=GVL_OPC/aut_mixingpump_net
+Data%20Access%20View\DocumentSettings\Items\000\115\DisplayName=aut_mixingpump_net
+Data%20Access%20View\DocumentSettings\Items\000\115\EUInfo=
+Data%20Access%20View\DocumentSettings\Items\000\115\ValuePrecision=-1
+Data%20Access%20View\DocumentSettings\Items\000\115\NodeId="ns=2;s=|var|B-Fortis CC-Slim S04.Application.GVL_OPC.aut_mixingpump_net"
+Data%20Access%20View\DocumentSettings\Items\000\115\Status=0
+Data%20Access%20View\DocumentSettings\Items\000\115\MonitoringMode=2
+Data%20Access%20View\DocumentSettings\Items\000\115\MonitoringParameters\DiscardOldest=1
+Data%20Access%20View\DocumentSettings\Items\000\115\MonitoringParameters\QueueSize=1
+Data%20Access%20View\DocumentSettings\Items\000\115\MonitoringParameters\SamplingInterval=500
+Data%20Access%20View\DocumentSettings\Items\000\116\BrowsePath=GVL_OPC/aut_solenoid_valve
+Data%20Access%20View\DocumentSettings\Items\000\116\DisplayName=aut_solenoid_valve
+Data%20Access%20View\DocumentSettings\Items\000\116\EUInfo=
+Data%20Access%20View\DocumentSettings\Items\000\116\ValuePrecision=-1
+Data%20Access%20View\DocumentSettings\Items\000\116\NodeId="ns=2;s=|var|B-Fortis CC-Slim S04.Application.GVL_OPC.aut_solenoid_valve"
+Data%20Access%20View\DocumentSettings\Items\000\116\Status=0
+Data%20Access%20View\DocumentSettings\Items\000\116\MonitoringMode=2
+Data%20Access%20View\DocumentSettings\Items\000\116\MonitoringParameters\DiscardOldest=1
+Data%20Access%20View\DocumentSettings\Items\000\116\MonitoringParameters\QueueSize=1
+Data%20Access%20View\DocumentSettings\Items\000\116\MonitoringParameters\SamplingInterval=500
+Data%20Access%20View\DocumentSettings\Items\000\117\BrowsePath=GVL_OPC/aut_waterpump
+Data%20Access%20View\DocumentSettings\Items\000\117\DisplayName=aut_waterpump
+Data%20Access%20View\DocumentSettings\Items\000\117\EUInfo=
+Data%20Access%20View\DocumentSettings\Items\000\117\ValuePrecision=-1
+Data%20Access%20View\DocumentSettings\Items\000\117\NodeId="ns=2;s=|var|B-Fortis CC-Slim S04.Application.GVL_OPC.aut_waterpump"
+Data%20Access%20View\DocumentSettings\Items\000\117\Status=0
+Data%20Access%20View\DocumentSettings\Items\000\117\MonitoringMode=2
+Data%20Access%20View\DocumentSettings\Items\000\117\MonitoringParameters\DiscardOldest=1
+Data%20Access%20View\DocumentSettings\Items\000\117\MonitoringParameters\QueueSize=1
+Data%20Access%20View\DocumentSettings\Items\000\117\MonitoringParameters\SamplingInterval=500
+Data%20Access%20View\DocumentSettings\Items\000\118\BrowsePath=GVL_OPC/button_mixer
+Data%20Access%20View\DocumentSettings\Items\000\118\DisplayName=button_mixer
+Data%20Access%20View\DocumentSettings\Items\000\118\EUInfo=
+Data%20Access%20View\DocumentSettings\Items\000\118\ValuePrecision=-1
+Data%20Access%20View\DocumentSettings\Items\000\118\NodeId="ns=2;s=|var|B-Fortis CC-Slim S04.Application.GVL_OPC.button_mixer"
+Data%20Access%20View\DocumentSettings\Items\000\118\Status=0
+Data%20Access%20View\DocumentSettings\Items\000\118\MonitoringMode=2
+Data%20Access%20View\DocumentSettings\Items\000\118\MonitoringParameters\DiscardOldest=1
+Data%20Access%20View\DocumentSettings\Items\000\118\MonitoringParameters\QueueSize=1
+Data%20Access%20View\DocumentSettings\Items\000\118\MonitoringParameters\SamplingInterval=500
+Data%20Access%20View\DocumentSettings\Items\000\119\BrowsePath=GVL_OPC/button_mixing_pump_fwd
+Data%20Access%20View\DocumentSettings\Items\000\119\DisplayName=button_mixing_pump_fwd
+Data%20Access%20View\DocumentSettings\Items\000\119\EUInfo=
+Data%20Access%20View\DocumentSettings\Items\000\119\ValuePrecision=-1
+Data%20Access%20View\DocumentSettings\Items\000\119\NodeId="ns=2;s=|var|B-Fortis CC-Slim S04.Application.GVL_OPC.button_mixing_pump_fwd"
+Data%20Access%20View\DocumentSettings\Items\000\119\Status=0
+Data%20Access%20View\DocumentSettings\Items\000\119\MonitoringMode=2
+Data%20Access%20View\DocumentSettings\Items\000\119\MonitoringParameters\DiscardOldest=1
+Data%20Access%20View\DocumentSettings\Items\000\119\MonitoringParameters\QueueSize=1
+Data%20Access%20View\DocumentSettings\Items\000\119\MonitoringParameters\SamplingInterval=500
+Data%20Access%20View\DocumentSettings\Items\000\120\BrowsePath=GVL_OPC/button_mixing_pump_rwd
+Data%20Access%20View\DocumentSettings\Items\000\120\DisplayName=button_mixing_pump_rwd
+Data%20Access%20View\DocumentSettings\Items\000\120\EUInfo=
+Data%20Access%20View\DocumentSettings\Items\000\120\ValuePrecision=-1
+Data%20Access%20View\DocumentSettings\Items\000\120\NodeId="ns=2;s=|var|B-Fortis CC-Slim S04.Application.GVL_OPC.button_mixing_pump_rwd"
+Data%20Access%20View\DocumentSettings\Items\000\120\Status=0
+Data%20Access%20View\DocumentSettings\Items\000\120\MonitoringMode=2
+Data%20Access%20View\DocumentSettings\Items\000\120\MonitoringParameters\DiscardOldest=1
+Data%20Access%20View\DocumentSettings\Items\000\120\MonitoringParameters\QueueSize=1
+Data%20Access%20View\DocumentSettings\Items\000\120\MonitoringParameters\SamplingInterval=500
+Data%20Access%20View\DocumentSettings\Items\000\121\BrowsePath=GVL_OPC/button_solenoid_valve
+Data%20Access%20View\DocumentSettings\Items\000\121\DisplayName=button_solenoid_valve
+Data%20Access%20View\DocumentSettings\Items\000\121\EUInfo=
+Data%20Access%20View\DocumentSettings\Items\000\121\ValuePrecision=-1
+Data%20Access%20View\DocumentSettings\Items\000\121\NodeId="ns=2;s=|var|B-Fortis CC-Slim S04.Application.GVL_OPC.button_solenoid_valve"
+Data%20Access%20View\DocumentSettings\Items\000\121\Status=0
+Data%20Access%20View\DocumentSettings\Items\000\121\MonitoringMode=2
+Data%20Access%20View\DocumentSettings\Items\000\121\MonitoringParameters\DiscardOldest=1
+Data%20Access%20View\DocumentSettings\Items\000\121\MonitoringParameters\QueueSize=1
+Data%20Access%20View\DocumentSettings\Items\000\121\MonitoringParameters\SamplingInterval=500
+Data%20Access%20View\DocumentSettings\Items\000\122\BrowsePath=GVL_OPC/button_value_water_down
+Data%20Access%20View\DocumentSettings\Items\000\122\DisplayName=button_value_water_down
+Data%20Access%20View\DocumentSettings\Items\000\122\EUInfo=
+Data%20Access%20View\DocumentSettings\Items\000\122\ValuePrecision=-1
+Data%20Access%20View\DocumentSettings\Items\000\122\NodeId="ns=2;s=|var|B-Fortis CC-Slim S04.Application.GVL_OPC.button_value_water_down"
+Data%20Access%20View\DocumentSettings\Items\000\122\Status=0
+Data%20Access%20View\DocumentSettings\Items\000\122\MonitoringMode=2
+Data%20Access%20View\DocumentSettings\Items\000\122\MonitoringParameters\DiscardOldest=1
+Data%20Access%20View\DocumentSettings\Items\000\122\MonitoringParameters\QueueSize=1
+Data%20Access%20View\DocumentSettings\Items\000\122\MonitoringParameters\SamplingInterval=500
+Data%20Access%20View\DocumentSettings\Items\000\123\BrowsePath=GVL_OPC/button_value_water_up
+Data%20Access%20View\DocumentSettings\Items\000\123\DisplayName=button_value_water_up
+Data%20Access%20View\DocumentSettings\Items\000\123\EUInfo=
+Data%20Access%20View\DocumentSettings\Items\000\123\ValuePrecision=-1
+Data%20Access%20View\DocumentSettings\Items\000\123\NodeId="ns=2;s=|var|B-Fortis CC-Slim S04.Application.GVL_OPC.button_value_water_up"
+Data%20Access%20View\DocumentSettings\Items\000\123\Status=0
+Data%20Access%20View\DocumentSettings\Items\000\123\MonitoringMode=2
+Data%20Access%20View\DocumentSettings\Items\000\123\MonitoringParameters\DiscardOldest=1
+Data%20Access%20View\DocumentSettings\Items\000\123\MonitoringParameters\QueueSize=1
+Data%20Access%20View\DocumentSettings\Items\000\123\MonitoringParameters\SamplingInterval=500
+Data%20Access%20View\DocumentSettings\Items\000\124\BrowsePath=GVL_OPC/button_waterpump
+Data%20Access%20View\DocumentSettings\Items\000\124\DisplayName=button_waterpump
+Data%20Access%20View\DocumentSettings\Items\000\124\EUInfo=
+Data%20Access%20View\DocumentSettings\Items\000\124\ValuePrecision=-1
+Data%20Access%20View\DocumentSettings\Items\000\124\NodeId="ns=2;s=|var|B-Fortis CC-Slim S04.Application.GVL_OPC.button_waterpump"
+Data%20Access%20View\DocumentSettings\Items\000\124\Status=0
+Data%20Access%20View\DocumentSettings\Items\000\124\MonitoringMode=2
+Data%20Access%20View\DocumentSettings\Items\000\124\MonitoringParameters\DiscardOldest=1
+Data%20Access%20View\DocumentSettings\Items\000\124\MonitoringParameters\QueueSize=1
+Data%20Access%20View\DocumentSettings\Items\000\124\MonitoringParameters\SamplingInterval=500
+Data%20Access%20View\DocumentSettings\Items\000\125\BrowsePath=GVL_OPC/delay_dry_material_probe
+Data%20Access%20View\DocumentSettings\Items\000\125\DisplayName=delay_dry_material_probe
+Data%20Access%20View\DocumentSettings\Items\000\125\EUInfo=
+Data%20Access%20View\DocumentSettings\Items\000\125\ValuePrecision=-1
+Data%20Access%20View\DocumentSettings\Items\000\125\NodeId="ns=2;s=|var|B-Fortis CC-Slim S04.Application.GVL_OPC.delay_dry_material_probe"
+Data%20Access%20View\DocumentSettings\Items\000\125\Status=0
+Data%20Access%20View\DocumentSettings\Items\000\125\MonitoringMode=2
+Data%20Access%20View\DocumentSettings\Items\000\125\MonitoringParameters\DiscardOldest=1
+Data%20Access%20View\DocumentSettings\Items\000\125\MonitoringParameters\QueueSize=1
+Data%20Access%20View\DocumentSettings\Items\000\125\MonitoringParameters\SamplingInterval=500
+Data%20Access%20View\DocumentSettings\Items\000\126\BrowsePath=GVL_OPC/delay_time_wet_material_probe_dynamically
+Data%20Access%20View\DocumentSettings\Items\000\126\DisplayName=delay_time_wet_material_probe_dynamically
+Data%20Access%20View\DocumentSettings\Items\000\126\EUInfo=
+Data%20Access%20View\DocumentSettings\Items\000\126\ValuePrecision=-1
+Data%20Access%20View\DocumentSettings\Items\000\126\NodeId="ns=2;s=|var|B-Fortis CC-Slim S04.Application.GVL_OPC.delay_time_wet_material_probe_dynamically"
+Data%20Access%20View\DocumentSettings\Items\000\126\Status=0
+Data%20Access%20View\DocumentSettings\Items\000\126\MonitoringMode=2
+Data%20Access%20View\DocumentSettings\Items\000\126\MonitoringParameters\DiscardOldest=1
+Data%20Access%20View\DocumentSettings\Items\000\126\MonitoringParameters\QueueSize=1
+Data%20Access%20View\DocumentSettings\Items\000\126\MonitoringParameters\SamplingInterval=500
+Data%20Access%20View\DocumentSettings\Items\000\127\BrowsePath=GVL_OPC/delay_time_wet_material_probe_statically
+Data%20Access%20View\DocumentSettings\Items\000\127\DisplayName=delay_time_wet_material_probe_statically
+Data%20Access%20View\DocumentSettings\Items\000\127\EUInfo=
+Data%20Access%20View\DocumentSettings\Items\000\127\ValuePrecision=-1
+Data%20Access%20View\DocumentSettings\Items\000\127\NodeId="ns=2;s=|var|B-Fortis CC-Slim S04.Application.GVL_OPC.delay_time_wet_material_probe_statically"
+Data%20Access%20View\DocumentSettings\Items\000\127\Status=0
+Data%20Access%20View\DocumentSettings\Items\000\127\MonitoringMode=2
+Data%20Access%20View\DocumentSettings\Items\000\127\MonitoringParameters\DiscardOldest=1
+Data%20Access%20View\DocumentSettings\Items\000\127\MonitoringParameters\QueueSize=1
+Data%20Access%20View\DocumentSettings\Items\000\127\MonitoringParameters\SamplingInterval=500
+Data%20Access%20View\DocumentSettings\Items\000\128\BrowsePath=GVL_OPC/dial_value_mixingpump
+Data%20Access%20View\DocumentSettings\Items\000\128\DisplayName=dial_value_mixingpump
+Data%20Access%20View\DocumentSettings\Items\000\128\EUInfo=
+Data%20Access%20View\DocumentSettings\Items\000\128\ValuePrecision=-1
+Data%20Access%20View\DocumentSettings\Items\000\128\NodeId="ns=2;s=|var|B-Fortis CC-Slim S04.Application.GVL_OPC.dial_value_mixingpump"
+Data%20Access%20View\DocumentSettings\Items\000\128\Status=0
+Data%20Access%20View\DocumentSettings\Items\000\128\MonitoringMode=2
+Data%20Access%20View\DocumentSettings\Items\000\128\MonitoringParameters\DiscardOldest=1
+Data%20Access%20View\DocumentSettings\Items\000\128\MonitoringParameters\QueueSize=1
+Data%20Access%20View\DocumentSettings\Items\000\128\MonitoringParameters\SamplingInterval=500
+Data%20Access%20View\DocumentSettings\Items\000\129\BrowsePath=GVL_OPC/dry_run_protection
+Data%20Access%20View\DocumentSettings\Items\000\129\DisplayName=dry_run_protection
+Data%20Access%20View\DocumentSettings\Items\000\129\EUInfo=
+Data%20Access%20View\DocumentSettings\Items\000\129\ValuePrecision=-1
+Data%20Access%20View\DocumentSettings\Items\000\129\NodeId="ns=2;s=|var|B-Fortis CC-Slim S04.Application.GVL_OPC.dry_run_protection"
+Data%20Access%20View\DocumentSettings\Items\000\129\Status=0
+Data%20Access%20View\DocumentSettings\Items\000\129\MonitoringMode=2
+Data%20Access%20View\DocumentSettings\Items\000\129\MonitoringParameters\DiscardOldest=1
+Data%20Access%20View\DocumentSettings\Items\000\129\MonitoringParameters\QueueSize=1
+Data%20Access%20View\DocumentSettings\Items\000\129\MonitoringParameters\SamplingInterval=500
+Data%20Access%20View\DocumentSettings\Items\000\130\BrowsePath=GVL_OPC/emergency_stop_ok
+Data%20Access%20View\DocumentSettings\Items\000\130\DisplayName=emergency_stop_ok
+Data%20Access%20View\DocumentSettings\Items\000\130\EUInfo=
+Data%20Access%20View\DocumentSettings\Items\000\130\ValuePrecision=-1
+Data%20Access%20View\DocumentSettings\Items\000\130\NodeId="ns=2;s=|var|B-Fortis CC-Slim S04.Application.GVL_OPC.emergency_stop_ok"
+Data%20Access%20View\DocumentSettings\Items\000\130\Status=0
+Data%20Access%20View\DocumentSettings\Items\000\130\MonitoringMode=2
+Data%20Access%20View\DocumentSettings\Items\000\130\MonitoringParameters\DiscardOldest=1
+Data%20Access%20View\DocumentSettings\Items\000\130\MonitoringParameters\QueueSize=1
+Data%20Access%20View\DocumentSettings\Items\000\130\MonitoringParameters\SamplingInterval=500
+Data%20Access%20View\DocumentSettings\Items\000\131\BrowsePath=GVL_OPC/error
+Data%20Access%20View\DocumentSettings\Items\000\131\DisplayName=error
+Data%20Access%20View\DocumentSettings\Items\000\131\EUInfo=
+Data%20Access%20View\DocumentSettings\Items\000\131\ValuePrecision=-1
+Data%20Access%20View\DocumentSettings\Items\000\131\NodeId="ns=2;s=|var|B-Fortis CC-Slim S04.Application.GVL_OPC.error"
+Data%20Access%20View\DocumentSettings\Items\000\131\Status=0
+Data%20Access%20View\DocumentSettings\Items\000\131\MonitoringMode=2
+Data%20Access%20View\DocumentSettings\Items\000\131\MonitoringParameters\DiscardOldest=1
+Data%20Access%20View\DocumentSettings\Items\000\131\MonitoringParameters\QueueSize=1
+Data%20Access%20View\DocumentSettings\Items\000\131\MonitoringParameters\SamplingInterval=500
+Data%20Access%20View\DocumentSettings\Items\000\132\BrowsePath=GVL_OPC/error_no
+Data%20Access%20View\DocumentSettings\Items\000\132\DisplayName=error_no
+Data%20Access%20View\DocumentSettings\Items\000\132\EUInfo=
+Data%20Access%20View\DocumentSettings\Items\000\132\ValuePrecision=-1
+Data%20Access%20View\DocumentSettings\Items\000\132\NodeId="ns=2;s=|var|B-Fortis CC-Slim S04.Application.GVL_OPC.error_no"
+Data%20Access%20View\DocumentSettings\Items\000\132\Status=0
+Data%20Access%20View\DocumentSettings\Items\000\132\MonitoringMode=2
+Data%20Access%20View\DocumentSettings\Items\000\132\MonitoringParameters\DiscardOldest=1
+Data%20Access%20View\DocumentSettings\Items\000\132\MonitoringParameters\QueueSize=1
+Data%20Access%20View\DocumentSettings\Items\000\132\MonitoringParameters\SamplingInterval=500
+Data%20Access%20View\DocumentSettings\Items\000\133\BrowsePath=GVL_OPC/last_errors
+Data%20Access%20View\DocumentSettings\Items\000\133\DisplayName=last_errors
+Data%20Access%20View\DocumentSettings\Items\000\133\EUInfo=
+Data%20Access%20View\DocumentSettings\Items\000\133\ValuePrecision=-1
+Data%20Access%20View\DocumentSettings\Items\000\133\NodeId="ns=2;s=|var|B-Fortis CC-Slim S04.Application.GVL_OPC.last_errors"
+Data%20Access%20View\DocumentSettings\Items\000\133\Status=0
+Data%20Access%20View\DocumentSettings\Items\000\133\MonitoringMode=2
+Data%20Access%20View\DocumentSettings\Items\000\133\MonitoringParameters\DiscardOldest=1
+Data%20Access%20View\DocumentSettings\Items\000\133\MonitoringParameters\QueueSize=1
+Data%20Access%20View\DocumentSettings\Items\000\133\MonitoringParameters\SamplingInterval=500
+Data%20Access%20View\DocumentSettings\Items\000\134\BrowsePath=GVL_OPC/mixer_water_control_disable
+Data%20Access%20View\DocumentSettings\Items\000\134\DisplayName=mixer_water_control_disable
+Data%20Access%20View\DocumentSettings\Items\000\134\EUInfo=
+Data%20Access%20View\DocumentSettings\Items\000\134\ValuePrecision=-1
+Data%20Access%20View\DocumentSettings\Items\000\134\NodeId="ns=2;s=|var|B-Fortis CC-Slim S04.Application.GVL_OPC.mixer_water_control_disable"
+Data%20Access%20View\DocumentSettings\Items\000\134\Status=0
+Data%20Access%20View\DocumentSettings\Items\000\134\MonitoringMode=2
+Data%20Access%20View\DocumentSettings\Items\000\134\MonitoringParameters\DiscardOldest=1
+Data%20Access%20View\DocumentSettings\Items\000\134\MonitoringParameters\QueueSize=1
+Data%20Access%20View\DocumentSettings\Items\000\134\MonitoringParameters\SamplingInterval=500
+Data%20Access%20View\DocumentSettings\Items\000\135\BrowsePath=GVL_OPC/reserve_AI_1
+Data%20Access%20View\DocumentSettings\Items\000\135\DisplayName=reserve_AI_1
+Data%20Access%20View\DocumentSettings\Items\000\135\EUInfo=
+Data%20Access%20View\DocumentSettings\Items\000\135\ValuePrecision=-1
+Data%20Access%20View\DocumentSettings\Items\000\135\NodeId="ns=2;s=|var|B-Fortis CC-Slim S04.Application.GVL_OPC.reserve_AI_1"
+Data%20Access%20View\DocumentSettings\Items\000\135\Status=0
+Data%20Access%20View\DocumentSettings\Items\000\135\MonitoringMode=2
+Data%20Access%20View\DocumentSettings\Items\000\135\MonitoringParameters\DiscardOldest=1
+Data%20Access%20View\DocumentSettings\Items\000\135\MonitoringParameters\QueueSize=1
+Data%20Access%20View\DocumentSettings\Items\000\135\MonitoringParameters\SamplingInterval=500
+Data%20Access%20View\DocumentSettings\Items\000\136\BrowsePath=GVL_OPC/reserve_AI_2
+Data%20Access%20View\DocumentSettings\Items\000\136\DisplayName=reserve_AI_2
+Data%20Access%20View\DocumentSettings\Items\000\136\EUInfo=
+Data%20Access%20View\DocumentSettings\Items\000\136\ValuePrecision=-1
+Data%20Access%20View\DocumentSettings\Items\000\136\NodeId="ns=2;s=|var|B-Fortis CC-Slim S04.Application.GVL_OPC.reserve_AI_2"
+Data%20Access%20View\DocumentSettings\Items\000\136\Status=0
+Data%20Access%20View\DocumentSettings\Items\000\136\MonitoringMode=2
+Data%20Access%20View\DocumentSettings\Items\000\136\MonitoringParameters\DiscardOldest=1
+Data%20Access%20View\DocumentSettings\Items\000\136\MonitoringParameters\QueueSize=1
+Data%20Access%20View\DocumentSettings\Items\000\136\MonitoringParameters\SamplingInterval=500
+Data%20Access%20View\DocumentSettings\Items\000\137\BrowsePath=GVL_OPC/reserve_AI_3
+Data%20Access%20View\DocumentSettings\Items\000\137\DisplayName=reserve_AI_3
+Data%20Access%20View\DocumentSettings\Items\000\137\EUInfo=
+Data%20Access%20View\DocumentSettings\Items\000\137\ValuePrecision=-1
+Data%20Access%20View\DocumentSettings\Items\000\137\NodeId="ns=2;s=|var|B-Fortis CC-Slim S04.Application.GVL_OPC.reserve_AI_3"
+Data%20Access%20View\DocumentSettings\Items\000\137\Status=0
+Data%20Access%20View\DocumentSettings\Items\000\137\MonitoringMode=2
+Data%20Access%20View\DocumentSettings\Items\000\137\MonitoringParameters\DiscardOldest=1
+Data%20Access%20View\DocumentSettings\Items\000\137\MonitoringParameters\QueueSize=1
+Data%20Access%20View\DocumentSettings\Items\000\137\MonitoringParameters\SamplingInterval=500
+Data%20Access%20View\DocumentSettings\Items\000\138\BrowsePath=GVL_OPC/reserve_AI_4
+Data%20Access%20View\DocumentSettings\Items\000\138\DisplayName=reserve_AI_4
+Data%20Access%20View\DocumentSettings\Items\000\138\EUInfo=
+Data%20Access%20View\DocumentSettings\Items\000\138\ValuePrecision=-1
+Data%20Access%20View\DocumentSettings\Items\000\138\NodeId="ns=2;s=|var|B-Fortis CC-Slim S04.Application.GVL_OPC.reserve_AI_4"
+Data%20Access%20View\DocumentSettings\Items\000\138\Status=0
+Data%20Access%20View\DocumentSettings\Items\000\138\MonitoringMode=2
+Data%20Access%20View\DocumentSettings\Items\000\138\MonitoringParameters\DiscardOldest=1
+Data%20Access%20View\DocumentSettings\Items\000\138\MonitoringParameters\QueueSize=1
+Data%20Access%20View\DocumentSettings\Items\000\138\MonitoringParameters\SamplingInterval=500
+Data%20Access%20View\DocumentSettings\Items\000\139\BrowsePath=GVL_OPC/reserve_AI_5
+Data%20Access%20View\DocumentSettings\Items\000\139\DisplayName=reserve_AI_5
+Data%20Access%20View\DocumentSettings\Items\000\139\EUInfo=
+Data%20Access%20View\DocumentSettings\Items\000\139\ValuePrecision=-1
+Data%20Access%20View\DocumentSettings\Items\000\139\NodeId="ns=2;s=|var|B-Fortis CC-Slim S04.Application.GVL_OPC.reserve_AI_5"
+Data%20Access%20View\DocumentSettings\Items\000\139\Status=0
+Data%20Access%20View\DocumentSettings\Items\000\139\MonitoringMode=2
+Data%20Access%20View\DocumentSettings\Items\000\139\MonitoringParameters\DiscardOldest=1
+Data%20Access%20View\DocumentSettings\Items\000\139\MonitoringParameters\QueueSize=1
+Data%20Access%20View\DocumentSettings\Items\000\139\MonitoringParameters\SamplingInterval=500
+Data%20Access%20View\DocumentSettings\Items\000\140\BrowsePath=GVL_OPC/reserve_AO_1
+Data%20Access%20View\DocumentSettings\Items\000\140\DisplayName=reserve_AO_1
+Data%20Access%20View\DocumentSettings\Items\000\140\EUInfo=
+Data%20Access%20View\DocumentSettings\Items\000\140\ValuePrecision=-1
+Data%20Access%20View\DocumentSettings\Items\000\140\NodeId="ns=2;s=|var|B-Fortis CC-Slim S04.Application.GVL_OPC.reserve_AO_1"
+Data%20Access%20View\DocumentSettings\Items\000\140\Status=0
+Data%20Access%20View\DocumentSettings\Items\000\140\MonitoringMode=2
+Data%20Access%20View\DocumentSettings\Items\000\140\MonitoringParameters\DiscardOldest=1
+Data%20Access%20View\DocumentSettings\Items\000\140\MonitoringParameters\QueueSize=1
+Data%20Access%20View\DocumentSettings\Items\000\140\MonitoringParameters\SamplingInterval=500
+Data%20Access%20View\DocumentSettings\Items\000\141\BrowsePath=GVL_OPC/reserve_AO_2
+Data%20Access%20View\DocumentSettings\Items\000\141\DisplayName=reserve_AO_2
+Data%20Access%20View\DocumentSettings\Items\000\141\EUInfo=
+Data%20Access%20View\DocumentSettings\Items\000\141\ValuePrecision=-1
+Data%20Access%20View\DocumentSettings\Items\000\141\NodeId="ns=2;s=|var|B-Fortis CC-Slim S04.Application.GVL_OPC.reserve_AO_2"
+Data%20Access%20View\DocumentSettings\Items\000\141\Status=0
+Data%20Access%20View\DocumentSettings\Items\000\141\MonitoringMode=2
+Data%20Access%20View\DocumentSettings\Items\000\141\MonitoringParameters\DiscardOldest=1
+Data%20Access%20View\DocumentSettings\Items\000\141\MonitoringParameters\QueueSize=1
+Data%20Access%20View\DocumentSettings\Items\000\141\MonitoringParameters\SamplingInterval=500
+Data%20Access%20View\DocumentSettings\Items\000\142\BrowsePath=GVL_OPC/reserve_DI_1
+Data%20Access%20View\DocumentSettings\Items\000\142\DisplayName=reserve_DI_1
+Data%20Access%20View\DocumentSettings\Items\000\142\EUInfo=
+Data%20Access%20View\DocumentSettings\Items\000\142\ValuePrecision=-1
+Data%20Access%20View\DocumentSettings\Items\000\142\NodeId="ns=2;s=|var|B-Fortis CC-Slim S04.Application.GVL_OPC.reserve_DI_1"
+Data%20Access%20View\DocumentSettings\Items\000\142\Status=0
+Data%20Access%20View\DocumentSettings\Items\000\142\MonitoringMode=2
+Data%20Access%20View\DocumentSettings\Items\000\142\MonitoringParameters\DiscardOldest=1
+Data%20Access%20View\DocumentSettings\Items\000\142\MonitoringParameters\QueueSize=1
+Data%20Access%20View\DocumentSettings\Items\000\142\MonitoringParameters\SamplingInterval=500
+Data%20Access%20View\DocumentSettings\Items\000\143\BrowsePath=GVL_OPC/reserve_DI_10
+Data%20Access%20View\DocumentSettings\Items\000\143\DisplayName=reserve_DI_10
+Data%20Access%20View\DocumentSettings\Items\000\143\EUInfo=
+Data%20Access%20View\DocumentSettings\Items\000\143\ValuePrecision=-1
+Data%20Access%20View\DocumentSettings\Items\000\143\NodeId="ns=2;s=|var|B-Fortis CC-Slim S04.Application.GVL_OPC.reserve_DI_10"
+Data%20Access%20View\DocumentSettings\Items\000\143\Status=0
+Data%20Access%20View\DocumentSettings\Items\000\143\MonitoringMode=2
+Data%20Access%20View\DocumentSettings\Items\000\143\MonitoringParameters\DiscardOldest=1
+Data%20Access%20View\DocumentSettings\Items\000\143\MonitoringParameters\QueueSize=1
+Data%20Access%20View\DocumentSettings\Items\000\143\MonitoringParameters\SamplingInterval=500
+Data%20Access%20View\DocumentSettings\Items\000\144\BrowsePath=GVL_OPC/reserve_DI_2
+Data%20Access%20View\DocumentSettings\Items\000\144\DisplayName=reserve_DI_2
+Data%20Access%20View\DocumentSettings\Items\000\144\EUInfo=
+Data%20Access%20View\DocumentSettings\Items\000\144\ValuePrecision=-1
+Data%20Access%20View\DocumentSettings\Items\000\144\NodeId="ns=2;s=|var|B-Fortis CC-Slim S04.Application.GVL_OPC.reserve_DI_2"
+Data%20Access%20View\DocumentSettings\Items\000\144\Status=0
+Data%20Access%20View\DocumentSettings\Items\000\144\MonitoringMode=2
+Data%20Access%20View\DocumentSettings\Items\000\144\MonitoringParameters\DiscardOldest=1
+Data%20Access%20View\DocumentSettings\Items\000\144\MonitoringParameters\QueueSize=1
+Data%20Access%20View\DocumentSettings\Items\000\144\MonitoringParameters\SamplingInterval=500
+Data%20Access%20View\DocumentSettings\Items\000\145\BrowsePath=GVL_OPC/reserve_DI_3
+Data%20Access%20View\DocumentSettings\Items\000\145\DisplayName=reserve_DI_3
+Data%20Access%20View\DocumentSettings\Items\000\145\EUInfo=
+Data%20Access%20View\DocumentSettings\Items\000\145\ValuePrecision=-1
+Data%20Access%20View\DocumentSettings\Items\000\145\NodeId="ns=2;s=|var|B-Fortis CC-Slim S04.Application.GVL_OPC.reserve_DI_3"
+Data%20Access%20View\DocumentSettings\Items\000\145\Status=0
+Data%20Access%20View\DocumentSettings\Items\000\145\MonitoringMode=2
+Data%20Access%20View\DocumentSettings\Items\000\145\MonitoringParameters\DiscardOldest=1
+Data%20Access%20View\DocumentSettings\Items\000\145\MonitoringParameters\QueueSize=1
+Data%20Access%20View\DocumentSettings\Items\000\145\MonitoringParameters\SamplingInterval=500
+Data%20Access%20View\DocumentSettings\Items\000\146\BrowsePath=GVL_OPC/reserve_DI_4
+Data%20Access%20View\DocumentSettings\Items\000\146\DisplayName=reserve_DI_4
+Data%20Access%20View\DocumentSettings\Items\000\146\EUInfo=
+Data%20Access%20View\DocumentSettings\Items\000\146\ValuePrecision=-1
+Data%20Access%20View\DocumentSettings\Items\000\146\NodeId="ns=2;s=|var|B-Fortis CC-Slim S04.Application.GVL_OPC.reserve_DI_4"
+Data%20Access%20View\DocumentSettings\Items\000\146\Status=0
+Data%20Access%20View\DocumentSettings\Items\000\146\MonitoringMode=2
+Data%20Access%20View\DocumentSettings\Items\000\146\MonitoringParameters\DiscardOldest=1
+Data%20Access%20View\DocumentSettings\Items\000\146\MonitoringParameters\QueueSize=1
+Data%20Access%20View\DocumentSettings\Items\000\146\MonitoringParameters\SamplingInterval=500
+Data%20Access%20View\DocumentSettings\Items\000\147\BrowsePath=GVL_OPC/reserve_DI_5
+Data%20Access%20View\DocumentSettings\Items\000\147\DisplayName=reserve_DI_5
+Data%20Access%20View\DocumentSettings\Items\000\147\EUInfo=
+Data%20Access%20View\DocumentSettings\Items\000\147\ValuePrecision=-1
+Data%20Access%20View\DocumentSettings\Items\000\147\NodeId="ns=2;s=|var|B-Fortis CC-Slim S04.Application.GVL_OPC.reserve_DI_5"
+Data%20Access%20View\DocumentSettings\Items\000\147\Status=0
+Data%20Access%20View\DocumentSettings\Items\000\147\MonitoringMode=2
+Data%20Access%20View\DocumentSettings\Items\000\147\MonitoringParameters\DiscardOldest=1
+Data%20Access%20View\DocumentSettings\Items\000\147\MonitoringParameters\QueueSize=1
+Data%20Access%20View\DocumentSettings\Items\000\147\MonitoringParameters\SamplingInterval=500
+Data%20Access%20View\DocumentSettings\Items\000\148\BrowsePath=GVL_OPC/reserve_DI_6
+Data%20Access%20View\DocumentSettings\Items\000\148\DisplayName=reserve_DI_6
+Data%20Access%20View\DocumentSettings\Items\000\148\EUInfo=
+Data%20Access%20View\DocumentSettings\Items\000\148\ValuePrecision=-1
+Data%20Access%20View\DocumentSettings\Items\000\148\NodeId="ns=2;s=|var|B-Fortis CC-Slim S04.Application.GVL_OPC.reserve_DI_6"
+Data%20Access%20View\DocumentSettings\Items\000\148\Status=0
+Data%20Access%20View\DocumentSettings\Items\000\148\MonitoringMode=2
+Data%20Access%20View\DocumentSettings\Items\000\148\MonitoringParameters\DiscardOldest=1
+Data%20Access%20View\DocumentSettings\Items\000\148\MonitoringParameters\QueueSize=1
+Data%20Access%20View\DocumentSettings\Items\000\148\MonitoringParameters\SamplingInterval=500
+Data%20Access%20View\DocumentSettings\Items\000\149\BrowsePath=GVL_OPC/reserve_DI_7
+Data%20Access%20View\DocumentSettings\Items\000\149\DisplayName=reserve_DI_7
+Data%20Access%20View\DocumentSettings\Items\000\149\EUInfo=
+Data%20Access%20View\DocumentSettings\Items\000\149\ValuePrecision=-1
+Data%20Access%20View\DocumentSettings\Items\000\149\NodeId="ns=2;s=|var|B-Fortis CC-Slim S04.Application.GVL_OPC.reserve_DI_7"
+Data%20Access%20View\DocumentSettings\Items\000\149\Status=0
+Data%20Access%20View\DocumentSettings\Items\000\149\MonitoringMode=2
+Data%20Access%20View\DocumentSettings\Items\000\149\MonitoringParameters\DiscardOldest=1
+Data%20Access%20View\DocumentSettings\Items\000\149\MonitoringParameters\QueueSize=1
+Data%20Access%20View\DocumentSettings\Items\000\149\MonitoringParameters\SamplingInterval=500
+Data%20Access%20View\DocumentSettings\Items\000\150\BrowsePath=GVL_OPC/reserve_DI_8
+Data%20Access%20View\DocumentSettings\Items\000\150\DisplayName=reserve_DI_8
+Data%20Access%20View\DocumentSettings\Items\000\150\EUInfo=
+Data%20Access%20View\DocumentSettings\Items\000\150\ValuePrecision=-1
+Data%20Access%20View\DocumentSettings\Items\000\150\NodeId="ns=2;s=|var|B-Fortis CC-Slim S04.Application.GVL_OPC.reserve_DI_8"
+Data%20Access%20View\DocumentSettings\Items\000\150\Status=0
+Data%20Access%20View\DocumentSettings\Items\000\150\MonitoringMode=2
+Data%20Access%20View\DocumentSettings\Items\000\150\MonitoringParameters\DiscardOldest=1
+Data%20Access%20View\DocumentSettings\Items\000\150\MonitoringParameters\QueueSize=1
+Data%20Access%20View\DocumentSettings\Items\000\150\MonitoringParameters\SamplingInterval=500
+Data%20Access%20View\DocumentSettings\Items\000\151\BrowsePath=GVL_OPC/reserve_DI_9
+Data%20Access%20View\DocumentSettings\Items\000\151\DisplayName=reserve_DI_9
+Data%20Access%20View\DocumentSettings\Items\000\151\EUInfo=
+Data%20Access%20View\DocumentSettings\Items\000\151\ValuePrecision=-1
+Data%20Access%20View\DocumentSettings\Items\000\151\NodeId="ns=2;s=|var|B-Fortis CC-Slim S04.Application.GVL_OPC.reserve_DI_9"
+Data%20Access%20View\DocumentSettings\Items\000\151\Status=0
+Data%20Access%20View\DocumentSettings\Items\000\151\MonitoringMode=2
+Data%20Access%20View\DocumentSettings\Items\000\151\MonitoringParameters\DiscardOldest=1
+Data%20Access%20View\DocumentSettings\Items\000\151\MonitoringParameters\QueueSize=1
+Data%20Access%20View\DocumentSettings\Items\000\151\MonitoringParameters\SamplingInterval=500
+Data%20Access%20View\DocumentSettings\Items\000\152\BrowsePath=GVL_OPC/reserve_DO_1
+Data%20Access%20View\DocumentSettings\Items\000\152\DisplayName=reserve_DO_1
+Data%20Access%20View\DocumentSettings\Items\000\152\EUInfo=
+Data%20Access%20View\DocumentSettings\Items\000\152\ValuePrecision=-1
+Data%20Access%20View\DocumentSettings\Items\000\152\NodeId="ns=2;s=|var|B-Fortis CC-Slim S04.Application.GVL_OPC.reserve_DO_1"
+Data%20Access%20View\DocumentSettings\Items\000\152\Status=0
+Data%20Access%20View\DocumentSettings\Items\000\152\MonitoringMode=2
+Data%20Access%20View\DocumentSettings\Items\000\152\MonitoringParameters\DiscardOldest=1
+Data%20Access%20View\DocumentSettings\Items\000\152\MonitoringParameters\QueueSize=1
+Data%20Access%20View\DocumentSettings\Items\000\152\MonitoringParameters\SamplingInterval=500
+Data%20Access%20View\DocumentSettings\Items\000\153\BrowsePath=GVL_OPC/reserve_DO_2
+Data%20Access%20View\DocumentSettings\Items\000\153\DisplayName=reserve_DO_2
+Data%20Access%20View\DocumentSettings\Items\000\153\EUInfo=
+Data%20Access%20View\DocumentSettings\Items\000\153\ValuePrecision=-1
+Data%20Access%20View\DocumentSettings\Items\000\153\NodeId="ns=2;s=|var|B-Fortis CC-Slim S04.Application.GVL_OPC.reserve_DO_2"
+Data%20Access%20View\DocumentSettings\Items\000\153\Status=0
+Data%20Access%20View\DocumentSettings\Items\000\153\MonitoringMode=2
+Data%20Access%20View\DocumentSettings\Items\000\153\MonitoringParameters\DiscardOldest=1
+Data%20Access%20View\DocumentSettings\Items\000\153\MonitoringParameters\QueueSize=1
+Data%20Access%20View\DocumentSettings\Items\000\153\MonitoringParameters\SamplingInterval=500
+Data%20Access%20View\DocumentSettings\Items\000\154\BrowsePath=GVL_OPC/reserve_DO_3
+Data%20Access%20View\DocumentSettings\Items\000\154\DisplayName=reserve_DO_3
+Data%20Access%20View\DocumentSettings\Items\000\154\EUInfo=
+Data%20Access%20View\DocumentSettings\Items\000\154\ValuePrecision=-1
+Data%20Access%20View\DocumentSettings\Items\000\154\NodeId="ns=2;s=|var|B-Fortis CC-Slim S04.Application.GVL_OPC.reserve_DO_3"
+Data%20Access%20View\DocumentSettings\Items\000\154\Status=0
+Data%20Access%20View\DocumentSettings\Items\000\154\MonitoringMode=2
+Data%20Access%20View\DocumentSettings\Items\000\154\MonitoringParameters\DiscardOldest=1
+Data%20Access%20View\DocumentSettings\Items\000\154\MonitoringParameters\QueueSize=1
+Data%20Access%20View\DocumentSettings\Items\000\154\MonitoringParameters\SamplingInterval=500
+Data%20Access%20View\DocumentSettings\Items\000\155\BrowsePath=GVL_OPC/reserve_DO_4
+Data%20Access%20View\DocumentSettings\Items\000\155\DisplayName=reserve_DO_4
+Data%20Access%20View\DocumentSettings\Items\000\155\EUInfo=
+Data%20Access%20View\DocumentSettings\Items\000\155\ValuePrecision=-1
+Data%20Access%20View\DocumentSettings\Items\000\155\NodeId="ns=2;s=|var|B-Fortis CC-Slim S04.Application.GVL_OPC.reserve_DO_4"
+Data%20Access%20View\DocumentSettings\Items\000\155\Status=0
+Data%20Access%20View\DocumentSettings\Items\000\155\MonitoringMode=2
+Data%20Access%20View\DocumentSettings\Items\000\155\MonitoringParameters\DiscardOldest=1
+Data%20Access%20View\DocumentSettings\Items\000\155\MonitoringParameters\QueueSize=1
+Data%20Access%20View\DocumentSettings\Items\000\155\MonitoringParameters\SamplingInterval=500
+Data%20Access%20View\DocumentSettings\Items\000\156\BrowsePath=GVL_OPC/reserve_DO_5
+Data%20Access%20View\DocumentSettings\Items\000\156\DisplayName=reserve_DO_5
+Data%20Access%20View\DocumentSettings\Items\000\156\EUInfo=
+Data%20Access%20View\DocumentSettings\Items\000\156\ValuePrecision=-1
+Data%20Access%20View\DocumentSettings\Items\000\156\NodeId="ns=2;s=|var|B-Fortis CC-Slim S04.Application.GVL_OPC.reserve_DO_5"
+Data%20Access%20View\DocumentSettings\Items\000\156\Status=0
+Data%20Access%20View\DocumentSettings\Items\000\156\MonitoringMode=2
+Data%20Access%20View\DocumentSettings\Items\000\156\MonitoringParameters\DiscardOldest=1
+Data%20Access%20View\DocumentSettings\Items\000\156\MonitoringParameters\QueueSize=1
+Data%20Access%20View\DocumentSettings\Items\000\156\MonitoringParameters\SamplingInterval=500
+Data%20Access%20View\DocumentSettings\Items\000\157\BrowsePath=GVL_OPC/reserve_DO_6
+Data%20Access%20View\DocumentSettings\Items\000\157\DisplayName=reserve_DO_6
+Data%20Access%20View\DocumentSettings\Items\000\157\EUInfo=
+Data%20Access%20View\DocumentSettings\Items\000\157\ValuePrecision=-1
+Data%20Access%20View\DocumentSettings\Items\000\157\NodeId="ns=2;s=|var|B-Fortis CC-Slim S04.Application.GVL_OPC.reserve_DO_6"
+Data%20Access%20View\DocumentSettings\Items\000\157\Status=0
+Data%20Access%20View\DocumentSettings\Items\000\157\MonitoringMode=2
+Data%20Access%20View\DocumentSettings\Items\000\157\MonitoringParameters\DiscardOldest=1
+Data%20Access%20View\DocumentSettings\Items\000\157\MonitoringParameters\QueueSize=1
+Data%20Access%20View\DocumentSettings\Items\000\157\MonitoringParameters\SamplingInterval=500
+Data%20Access%20View\DocumentSettings\Items\000\158\BrowsePath=GVL_OPC/reserve_DO_7
+Data%20Access%20View\DocumentSettings\Items\000\158\DisplayName=reserve_DO_7
+Data%20Access%20View\DocumentSettings\Items\000\158\EUInfo=
+Data%20Access%20View\DocumentSettings\Items\000\158\ValuePrecision=-1
+Data%20Access%20View\DocumentSettings\Items\000\158\NodeId="ns=2;s=|var|B-Fortis CC-Slim S04.Application.GVL_OPC.reserve_DO_7"
+Data%20Access%20View\DocumentSettings\Items\000\158\Status=0
+Data%20Access%20View\DocumentSettings\Items\000\158\MonitoringMode=2
+Data%20Access%20View\DocumentSettings\Items\000\158\MonitoringParameters\DiscardOldest=1
+Data%20Access%20View\DocumentSettings\Items\000\158\MonitoringParameters\QueueSize=1
+Data%20Access%20View\DocumentSettings\Items\000\158\MonitoringParameters\SamplingInterval=500
+Data%20Access%20View\DocumentSettings\Items\000\159\BrowsePath=GVL_OPC/reserve_DO_8
+Data%20Access%20View\DocumentSettings\Items\000\159\DisplayName=reserve_DO_8
+Data%20Access%20View\DocumentSettings\Items\000\159\EUInfo=
+Data%20Access%20View\DocumentSettings\Items\000\159\ValuePrecision=-1
+Data%20Access%20View\DocumentSettings\Items\000\159\NodeId="ns=2;s=|var|B-Fortis CC-Slim S04.Application.GVL_OPC.reserve_DO_8"
+Data%20Access%20View\DocumentSettings\Items\000\159\Status=0
+Data%20Access%20View\DocumentSettings\Items\000\159\MonitoringMode=2
+Data%20Access%20View\DocumentSettings\Items\000\159\MonitoringParameters\DiscardOldest=1
+Data%20Access%20View\DocumentSettings\Items\000\159\MonitoringParameters\QueueSize=1
+Data%20Access%20View\DocumentSettings\Items\000\159\MonitoringParameters\SamplingInterval=500
+Data%20Access%20View\DocumentSettings\Items\000\160\BrowsePath=GVL_OPC/running_time_reverse
+Data%20Access%20View\DocumentSettings\Items\000\160\DisplayName=running_time_reverse
+Data%20Access%20View\DocumentSettings\Items\000\160\EUInfo=
+Data%20Access%20View\DocumentSettings\Items\000\160\ValuePrecision=-1
+Data%20Access%20View\DocumentSettings\Items\000\160\NodeId="ns=2;s=|var|B-Fortis CC-Slim S04.Application.GVL_OPC.running_time_reverse"
+Data%20Access%20View\DocumentSettings\Items\000\160\Status=0
+Data%20Access%20View\DocumentSettings\Items\000\160\MonitoringMode=2
+Data%20Access%20View\DocumentSettings\Items\000\160\MonitoringParameters\DiscardOldest=1
+Data%20Access%20View\DocumentSettings\Items\000\160\MonitoringParameters\QueueSize=1
+Data%20Access%20View\DocumentSettings\Items\000\160\MonitoringParameters\SamplingInterval=500
+Data%20Access%20View\DocumentSettings\Items\000\161\BrowsePath=GVL_OPC/runtime_mixer_motor
+Data%20Access%20View\DocumentSettings\Items\000\161\DisplayName=runtime_mixer_motor
+Data%20Access%20View\DocumentSettings\Items\000\161\EUInfo=
+Data%20Access%20View\DocumentSettings\Items\000\161\ValuePrecision=-1
+Data%20Access%20View\DocumentSettings\Items\000\161\NodeId="ns=2;s=|var|B-Fortis CC-Slim S04.Application.GVL_OPC.runtime_mixer_motor"
+Data%20Access%20View\DocumentSettings\Items\000\161\Status=0
+Data%20Access%20View\DocumentSettings\Items\000\161\MonitoringMode=2
+Data%20Access%20View\DocumentSettings\Items\000\161\MonitoringParameters\DiscardOldest=1
+Data%20Access%20View\DocumentSettings\Items\000\161\MonitoringParameters\QueueSize=1
+Data%20Access%20View\DocumentSettings\Items\000\161\MonitoringParameters\SamplingInterval=500
+Data%20Access%20View\DocumentSettings\Items\000\162\BrowsePath=GVL_OPC/runtime_mp_motor
+Data%20Access%20View\DocumentSettings\Items\000\162\DisplayName=runtime_mp_motor
+Data%20Access%20View\DocumentSettings\Items\000\162\EUInfo=
+Data%20Access%20View\DocumentSettings\Items\000\162\ValuePrecision=-1
+Data%20Access%20View\DocumentSettings\Items\000\162\NodeId="ns=2;s=|var|B-Fortis CC-Slim S04.Application.GVL_OPC.runtime_mp_motor"
+Data%20Access%20View\DocumentSettings\Items\000\162\Status=0
+Data%20Access%20View\DocumentSettings\Items\000\162\MonitoringMode=2
+Data%20Access%20View\DocumentSettings\Items\000\162\MonitoringParameters\DiscardOldest=1
+Data%20Access%20View\DocumentSettings\Items\000\162\MonitoringParameters\QueueSize=1
+Data%20Access%20View\DocumentSettings\Items\000\162\MonitoringParameters\SamplingInterval=500
+Data%20Access%20View\DocumentSettings\Items\000\163\BrowsePath=GVL_OPC/runtime_ms_motor
+Data%20Access%20View\DocumentSettings\Items\000\163\DisplayName=runtime_ms_motor
+Data%20Access%20View\DocumentSettings\Items\000\163\EUInfo=
+Data%20Access%20View\DocumentSettings\Items\000\163\ValuePrecision=-1
+Data%20Access%20View\DocumentSettings\Items\000\163\NodeId="ns=2;s=|var|B-Fortis CC-Slim S04.Application.GVL_OPC.runtime_ms_motor"
+Data%20Access%20View\DocumentSettings\Items\000\163\Status=0
+Data%20Access%20View\DocumentSettings\Items\000\163\MonitoringMode=2
+Data%20Access%20View\DocumentSettings\Items\000\163\MonitoringParameters\DiscardOldest=1
+Data%20Access%20View\DocumentSettings\Items\000\163\MonitoringParameters\QueueSize=1
+Data%20Access%20View\DocumentSettings\Items\000\163\MonitoringParameters\SamplingInterval=500
+Data%20Access%20View\DocumentSettings\Items\000\164\BrowsePath=GVL_OPC/runtime_ts_motor
+Data%20Access%20View\DocumentSettings\Items\000\164\DisplayName=runtime_ts_motor
+Data%20Access%20View\DocumentSettings\Items\000\164\EUInfo=
+Data%20Access%20View\DocumentSettings\Items\000\164\ValuePrecision=-1
+Data%20Access%20View\DocumentSettings\Items\000\164\NodeId="ns=2;s=|var|B-Fortis CC-Slim S04.Application.GVL_OPC.runtime_ts_motor"
+Data%20Access%20View\DocumentSettings\Items\000\164\Status=0
+Data%20Access%20View\DocumentSettings\Items\000\164\MonitoringMode=2
+Data%20Access%20View\DocumentSettings\Items\000\164\MonitoringParameters\DiscardOldest=1
+Data%20Access%20View\DocumentSettings\Items\000\164\MonitoringParameters\QueueSize=1
+Data%20Access%20View\DocumentSettings\Items\000\164\MonitoringParameters\SamplingInterval=500
+Data%20Access%20View\DocumentSettings\Items\000\165\BrowsePath=GVL_OPC/runtime_wormpump
+Data%20Access%20View\DocumentSettings\Items\000\165\DisplayName=runtime_wormpump
+Data%20Access%20View\DocumentSettings\Items\000\165\EUInfo=
+Data%20Access%20View\DocumentSettings\Items\000\165\ValuePrecision=-1
+Data%20Access%20View\DocumentSettings\Items\000\165\NodeId="ns=2;s=|var|B-Fortis CC-Slim S04.Application.GVL_OPC.runtime_wormpump"
+Data%20Access%20View\DocumentSettings\Items\000\165\Status=0
+Data%20Access%20View\DocumentSettings\Items\000\165\MonitoringMode=2
+Data%20Access%20View\DocumentSettings\Items\000\165\MonitoringParameters\DiscardOldest=1
+Data%20Access%20View\DocumentSettings\Items\000\165\MonitoringParameters\QueueSize=1
+Data%20Access%20View\DocumentSettings\Items\000\165\MonitoringParameters\SamplingInterval=500
+Data%20Access%20View\DocumentSettings\Items\000\166\BrowsePath=GVL_OPC/runtime_wp_motor
+Data%20Access%20View\DocumentSettings\Items\000\166\DisplayName=runtime_wp_motor
+Data%20Access%20View\DocumentSettings\Items\000\166\EUInfo=
+Data%20Access%20View\DocumentSettings\Items\000\166\ValuePrecision=-1
+Data%20Access%20View\DocumentSettings\Items\000\166\NodeId="ns=2;s=|var|B-Fortis CC-Slim S04.Application.GVL_OPC.runtime_wp_motor"
+Data%20Access%20View\DocumentSettings\Items\000\166\Status=0
+Data%20Access%20View\DocumentSettings\Items\000\166\MonitoringMode=2
+Data%20Access%20View\DocumentSettings\Items\000\166\MonitoringParameters\DiscardOldest=1
+Data%20Access%20View\DocumentSettings\Items\000\166\MonitoringParameters\QueueSize=1
+Data%20Access%20View\DocumentSettings\Items\000\166\MonitoringParameters\SamplingInterval=500
+Data%20Access%20View\DocumentSettings\Items\000\167\BrowsePath=GVL_OPC/set_value_dosingpump
+Data%20Access%20View\DocumentSettings\Items\000\167\DisplayName=set_value_dosingpump
+Data%20Access%20View\DocumentSettings\Items\000\167\EUInfo=
+Data%20Access%20View\DocumentSettings\Items\000\167\ValuePrecision=-1
+Data%20Access%20View\DocumentSettings\Items\000\167\NodeId="ns=2;s=|var|B-Fortis CC-Slim S04.Application.GVL_OPC.set_value_dosingpump"
+Data%20Access%20View\DocumentSettings\Items\000\167\Status=0
+Data%20Access%20View\DocumentSettings\Items\000\167\MonitoringMode=2
+Data%20Access%20View\DocumentSettings\Items\000\167\MonitoringParameters\DiscardOldest=1
+Data%20Access%20View\DocumentSettings\Items\000\167\MonitoringParameters\QueueSize=1
+Data%20Access%20View\DocumentSettings\Items\000\167\MonitoringParameters\SamplingInterval=500
+Data%20Access%20View\DocumentSettings\Items\000\168\BrowsePath=GVL_OPC/set_value_mixingpump
+Data%20Access%20View\DocumentSettings\Items\000\168\DisplayName=set_value_mixingpump
+Data%20Access%20View\DocumentSettings\Items\000\168\EUInfo=
+Data%20Access%20View\DocumentSettings\Items\000\168\ValuePrecision=-1
+Data%20Access%20View\DocumentSettings\Items\000\168\NodeId="ns=2;s=|var|B-Fortis CC-Slim S04.Application.GVL_OPC.set_value_mixingpump"
+Data%20Access%20View\DocumentSettings\Items\000\168\Status=0
+Data%20Access%20View\DocumentSettings\Items\000\168\MonitoringMode=2
+Data%20Access%20View\DocumentSettings\Items\000\168\MonitoringParameters\DiscardOldest=1
+Data%20Access%20View\DocumentSettings\Items\000\168\MonitoringParameters\QueueSize=1
+Data%20Access%20View\DocumentSettings\Items\000\168\MonitoringParameters\SamplingInterval=500
+Data%20Access%20View\DocumentSettings\Items\000\169\BrowsePath=GVL_OPC/set_value_water_flow
+Data%20Access%20View\DocumentSettings\Items\000\169\DisplayName=set_value_water_flow
+Data%20Access%20View\DocumentSettings\Items\000\169\EUInfo=
+Data%20Access%20View\DocumentSettings\Items\000\169\ValuePrecision=-1
+Data%20Access%20View\DocumentSettings\Items\000\169\NodeId="ns=2;s=|var|B-Fortis CC-Slim S04.Application.GVL_OPC.set_value_water_flow"
+Data%20Access%20View\DocumentSettings\Items\000\169\Status=0
+Data%20Access%20View\DocumentSettings\Items\000\169\MonitoringMode=2
+Data%20Access%20View\DocumentSettings\Items\000\169\MonitoringParameters\DiscardOldest=1
+Data%20Access%20View\DocumentSettings\Items\000\169\MonitoringParameters\QueueSize=1
+Data%20Access%20View\DocumentSettings\Items\000\169\MonitoringParameters\SamplingInterval=500
+Data%20Access%20View\DocumentSettings\Items\000\170\BrowsePath=GVL_OPC/state_circuit_breaker_fc_ok
+Data%20Access%20View\DocumentSettings\Items\000\170\DisplayName=state_circuit_breaker_fc_ok
+Data%20Access%20View\DocumentSettings\Items\000\170\EUInfo=
+Data%20Access%20View\DocumentSettings\Items\000\170\ValuePrecision=-1
+Data%20Access%20View\DocumentSettings\Items\000\170\NodeId="ns=2;s=|var|B-Fortis CC-Slim S04.Application.GVL_OPC.state_circuit_breaker_fc_ok"
+Data%20Access%20View\DocumentSettings\Items\000\170\Status=0
+Data%20Access%20View\DocumentSettings\Items\000\170\MonitoringMode=2
+Data%20Access%20View\DocumentSettings\Items\000\170\MonitoringParameters\DiscardOldest=1
+Data%20Access%20View\DocumentSettings\Items\000\170\MonitoringParameters\QueueSize=1
+Data%20Access%20View\DocumentSettings\Items\000\170\MonitoringParameters\SamplingInterval=500
+Data%20Access%20View\DocumentSettings\Items\000\171\BrowsePath=GVL_OPC/state_circuit_breaker_ok
+Data%20Access%20View\DocumentSettings\Items\000\171\DisplayName=state_circuit_breaker_ok
+Data%20Access%20View\DocumentSettings\Items\000\171\EUInfo=
+Data%20Access%20View\DocumentSettings\Items\000\171\ValuePrecision=-1
+Data%20Access%20View\DocumentSettings\Items\000\171\NodeId="ns=2;s=|var|B-Fortis CC-Slim S04.Application.GVL_OPC.state_circuit_breaker_ok"
+Data%20Access%20View\DocumentSettings\Items\000\171\Status=0
+Data%20Access%20View\DocumentSettings\Items\000\171\MonitoringMode=2
+Data%20Access%20View\DocumentSettings\Items\000\171\MonitoringParameters\DiscardOldest=1
+Data%20Access%20View\DocumentSettings\Items\000\171\MonitoringParameters\QueueSize=1
+Data%20Access%20View\DocumentSettings\Items\000\171\MonitoringParameters\SamplingInterval=500
+Data%20Access%20View\DocumentSettings\Items\000\172\BrowsePath=GVL_OPC/state_delay_time_wet_material_probe
+Data%20Access%20View\DocumentSettings\Items\000\172\DisplayName=state_delay_time_wet_material_probe
+Data%20Access%20View\DocumentSettings\Items\000\172\EUInfo=
+Data%20Access%20View\DocumentSettings\Items\000\172\ValuePrecision=-1
+Data%20Access%20View\DocumentSettings\Items\000\172\NodeId="ns=2;s=|var|B-Fortis CC-Slim S04.Application.GVL_OPC.state_delay_time_wet_material_probe"
+Data%20Access%20View\DocumentSettings\Items\000\172\Status=0
+Data%20Access%20View\DocumentSettings\Items\000\172\MonitoringMode=2
+Data%20Access%20View\DocumentSettings\Items\000\172\MonitoringParameters\DiscardOldest=1
+Data%20Access%20View\DocumentSettings\Items\000\172\MonitoringParameters\QueueSize=1
+Data%20Access%20View\DocumentSettings\Items\000\172\MonitoringParameters\SamplingInterval=500
+Data%20Access%20View\DocumentSettings\Items\000\173\BrowsePath=GVL_OPC/state_dosingpump_on
+Data%20Access%20View\DocumentSettings\Items\000\173\DisplayName=state_dosingpump_on
+Data%20Access%20View\DocumentSettings\Items\000\173\EUInfo=
+Data%20Access%20View\DocumentSettings\Items\000\173\ValuePrecision=-1
+Data%20Access%20View\DocumentSettings\Items\000\173\NodeId="ns=2;s=|var|B-Fortis CC-Slim S04.Application.GVL_OPC.state_dosingpump_on"
+Data%20Access%20View\DocumentSettings\Items\000\173\Status=0
+Data%20Access%20View\DocumentSettings\Items\000\173\MonitoringMode=2
+Data%20Access%20View\DocumentSettings\Items\000\173\MonitoringParameters\DiscardOldest=1
+Data%20Access%20View\DocumentSettings\Items\000\173\MonitoringParameters\QueueSize=1
+Data%20Access%20View\DocumentSettings\Items\000\173\MonitoringParameters\SamplingInterval=500
+Data%20Access%20View\DocumentSettings\Items\000\174\BrowsePath=GVL_OPC/state_drymaterialprobe
+Data%20Access%20View\DocumentSettings\Items\000\174\DisplayName=state_drymaterialprobe
+Data%20Access%20View\DocumentSettings\Items\000\174\EUInfo=
+Data%20Access%20View\DocumentSettings\Items\000\174\ValuePrecision=-1
+Data%20Access%20View\DocumentSettings\Items\000\174\NodeId="ns=2;s=|var|B-Fortis CC-Slim S04.Application.GVL_OPC.state_drymaterialprobe"
+Data%20Access%20View\DocumentSettings\Items\000\174\Status=0
+Data%20Access%20View\DocumentSettings\Items\000\174\MonitoringMode=2
+Data%20Access%20View\DocumentSettings\Items\000\174\MonitoringParameters\DiscardOldest=1
+Data%20Access%20View\DocumentSettings\Items\000\174\MonitoringParameters\QueueSize=1
+Data%20Access%20View\DocumentSettings\Items\000\174\MonitoringParameters\SamplingInterval=500
+Data%20Access%20View\DocumentSettings\Items\000\175\BrowsePath=GVL_OPC/state_fc_error
+Data%20Access%20View\DocumentSettings\Items\000\175\DisplayName=state_fc_error
+Data%20Access%20View\DocumentSettings\Items\000\175\EUInfo=
+Data%20Access%20View\DocumentSettings\Items\000\175\ValuePrecision=-1
+Data%20Access%20View\DocumentSettings\Items\000\175\NodeId="ns=2;s=|var|B-Fortis CC-Slim S04.Application.GVL_OPC.state_fc_error"
+Data%20Access%20View\DocumentSettings\Items\000\175\Status=0
+Data%20Access%20View\DocumentSettings\Items\000\175\MonitoringMode=2
+Data%20Access%20View\DocumentSettings\Items\000\175\MonitoringParameters\DiscardOldest=1
+Data%20Access%20View\DocumentSettings\Items\000\175\MonitoringParameters\QueueSize=1
+Data%20Access%20View\DocumentSettings\Items\000\175\MonitoringParameters\SamplingInterval=500
+Data%20Access%20View\DocumentSettings\Items\000\176\BrowsePath=GVL_OPC/state_fc_fwd
+Data%20Access%20View\DocumentSettings\Items\000\176\DisplayName=state_fc_fwd
+Data%20Access%20View\DocumentSettings\Items\000\176\EUInfo=
+Data%20Access%20View\DocumentSettings\Items\000\176\ValuePrecision=-1
+Data%20Access%20View\DocumentSettings\Items\000\176\NodeId="ns=2;s=|var|B-Fortis CC-Slim S04.Application.GVL_OPC.state_fc_fwd"
+Data%20Access%20View\DocumentSettings\Items\000\176\Status=0
+Data%20Access%20View\DocumentSettings\Items\000\176\MonitoringMode=2
+Data%20Access%20View\DocumentSettings\Items\000\176\MonitoringParameters\DiscardOldest=1
+Data%20Access%20View\DocumentSettings\Items\000\176\MonitoringParameters\QueueSize=1
+Data%20Access%20View\DocumentSettings\Items\000\176\MonitoringParameters\SamplingInterval=500
+Data%20Access%20View\DocumentSettings\Items\000\177\BrowsePath=GVL_OPC/state_fc_rwd
+Data%20Access%20View\DocumentSettings\Items\000\177\DisplayName=state_fc_rwd
+Data%20Access%20View\DocumentSettings\Items\000\177\EUInfo=
+Data%20Access%20View\DocumentSettings\Items\000\177\ValuePrecision=-1
+Data%20Access%20View\DocumentSettings\Items\000\177\NodeId="ns=2;s=|var|B-Fortis CC-Slim S04.Application.GVL_OPC.state_fc_rwd"
+Data%20Access%20View\DocumentSettings\Items\000\177\Status=0
+Data%20Access%20View\DocumentSettings\Items\000\177\MonitoringMode=2
+Data%20Access%20View\DocumentSettings\Items\000\177\MonitoringParameters\DiscardOldest=1
+Data%20Access%20View\DocumentSettings\Items\000\177\MonitoringParameters\QueueSize=1
+Data%20Access%20View\DocumentSettings\Items\000\177\MonitoringParameters\SamplingInterval=500
+Data%20Access%20View\DocumentSettings\Items\000\178\BrowsePath=GVL_OPC/state_light_fc_fwd
+Data%20Access%20View\DocumentSettings\Items\000\178\DisplayName=state_light_fc_fwd
+Data%20Access%20View\DocumentSettings\Items\000\178\EUInfo=
+Data%20Access%20View\DocumentSettings\Items\000\178\ValuePrecision=-1
+Data%20Access%20View\DocumentSettings\Items\000\178\NodeId="ns=2;s=|var|B-Fortis CC-Slim S04.Application.GVL_OPC.state_light_fc_fwd"
+Data%20Access%20View\DocumentSettings\Items\000\178\Status=0
+Data%20Access%20View\DocumentSettings\Items\000\178\MonitoringMode=2
+Data%20Access%20View\DocumentSettings\Items\000\178\MonitoringParameters\DiscardOldest=1
+Data%20Access%20View\DocumentSettings\Items\000\178\MonitoringParameters\QueueSize=1
+Data%20Access%20View\DocumentSettings\Items\000\178\MonitoringParameters\SamplingInterval=500
+Data%20Access%20View\DocumentSettings\Items\000\179\BrowsePath=GVL_OPC/state_light_fc_rwd
+Data%20Access%20View\DocumentSettings\Items\000\179\DisplayName=state_light_fc_rwd
+Data%20Access%20View\DocumentSettings\Items\000\179\EUInfo=
+Data%20Access%20View\DocumentSettings\Items\000\179\ValuePrecision=-1
+Data%20Access%20View\DocumentSettings\Items\000\179\NodeId="ns=2;s=|var|B-Fortis CC-Slim S04.Application.GVL_OPC.state_light_fc_rwd"
+Data%20Access%20View\DocumentSettings\Items\000\179\Status=0
+Data%20Access%20View\DocumentSettings\Items\000\179\MonitoringMode=2
+Data%20Access%20View\DocumentSettings\Items\000\179\MonitoringParameters\DiscardOldest=1
+Data%20Access%20View\DocumentSettings\Items\000\179\MonitoringParameters\QueueSize=1
+Data%20Access%20View\DocumentSettings\Items\000\179\MonitoringParameters\SamplingInterval=500
+Data%20Access%20View\DocumentSettings\Items\000\180\BrowsePath=GVL_OPC/state_light_mixer
+Data%20Access%20View\DocumentSettings\Items\000\180\DisplayName=state_light_mixer
+Data%20Access%20View\DocumentSettings\Items\000\180\EUInfo=
+Data%20Access%20View\DocumentSettings\Items\000\180\ValuePrecision=-1
+Data%20Access%20View\DocumentSettings\Items\000\180\NodeId="ns=2;s=|var|B-Fortis CC-Slim S04.Application.GVL_OPC.state_light_mixer"
+Data%20Access%20View\DocumentSettings\Items\000\180\Status=0
+Data%20Access%20View\DocumentSettings\Items\000\180\MonitoringMode=2
+Data%20Access%20View\DocumentSettings\Items\000\180\MonitoringParameters\DiscardOldest=1
+Data%20Access%20View\DocumentSettings\Items\000\180\MonitoringParameters\QueueSize=1
+Data%20Access%20View\DocumentSettings\Items\000\180\MonitoringParameters\SamplingInterval=500
+Data%20Access%20View\DocumentSettings\Items\000\181\BrowsePath=GVL_OPC/state_light_solenoidvalve
+Data%20Access%20View\DocumentSettings\Items\000\181\DisplayName=state_light_solenoidvalve
+Data%20Access%20View\DocumentSettings\Items\000\181\EUInfo=
+Data%20Access%20View\DocumentSettings\Items\000\181\ValuePrecision=-1
+Data%20Access%20View\DocumentSettings\Items\000\181\NodeId="ns=2;s=|var|B-Fortis CC-Slim S04.Application.GVL_OPC.state_light_solenoidvalve"
+Data%20Access%20View\DocumentSettings\Items\000\181\Status=0
+Data%20Access%20View\DocumentSettings\Items\000\181\MonitoringMode=2
+Data%20Access%20View\DocumentSettings\Items\000\181\MonitoringParameters\DiscardOldest=1
+Data%20Access%20View\DocumentSettings\Items\000\181\MonitoringParameters\QueueSize=1
+Data%20Access%20View\DocumentSettings\Items\000\181\MonitoringParameters\SamplingInterval=500
+Data%20Access%20View\DocumentSettings\Items\000\182\BrowsePath=GVL_OPC/state_light_waterpump
+Data%20Access%20View\DocumentSettings\Items\000\182\DisplayName=state_light_waterpump
+Data%20Access%20View\DocumentSettings\Items\000\182\EUInfo=
+Data%20Access%20View\DocumentSettings\Items\000\182\ValuePrecision=-1
+Data%20Access%20View\DocumentSettings\Items\000\182\NodeId="ns=2;s=|var|B-Fortis CC-Slim S04.Application.GVL_OPC.state_light_waterpump"
+Data%20Access%20View\DocumentSettings\Items\000\182\Status=0
+Data%20Access%20View\DocumentSettings\Items\000\182\MonitoringMode=2
+Data%20Access%20View\DocumentSettings\Items\000\182\MonitoringParameters\DiscardOldest=1
+Data%20Access%20View\DocumentSettings\Items\000\182\MonitoringParameters\QueueSize=1
+Data%20Access%20View\DocumentSettings\Items\000\182\MonitoringParameters\SamplingInterval=500
+Data%20Access%20View\DocumentSettings\Items\000\183\BrowsePath=GVL_OPC/state_light_waterset_on
+Data%20Access%20View\DocumentSettings\Items\000\183\DisplayName=state_light_waterset_on
+Data%20Access%20View\DocumentSettings\Items\000\183\EUInfo=
+Data%20Access%20View\DocumentSettings\Items\000\183\ValuePrecision=-1
+Data%20Access%20View\DocumentSettings\Items\000\183\NodeId="ns=2;s=|var|B-Fortis CC-Slim S04.Application.GVL_OPC.state_light_waterset_on"
+Data%20Access%20View\DocumentSettings\Items\000\183\Status=0
+Data%20Access%20View\DocumentSettings\Items\000\183\MonitoringMode=2
+Data%20Access%20View\DocumentSettings\Items\000\183\MonitoringParameters\DiscardOldest=1
+Data%20Access%20View\DocumentSettings\Items\000\183\MonitoringParameters\QueueSize=1
+Data%20Access%20View\DocumentSettings\Items\000\183\MonitoringParameters\SamplingInterval=500
+Data%20Access%20View\DocumentSettings\Items\000\184\BrowsePath=GVL_OPC/state_light_wetmaterialprobe
+Data%20Access%20View\DocumentSettings\Items\000\184\DisplayName=state_light_wetmaterialprobe
+Data%20Access%20View\DocumentSettings\Items\000\184\EUInfo=
+Data%20Access%20View\DocumentSettings\Items\000\184\ValuePrecision=-1
+Data%20Access%20View\DocumentSettings\Items\000\184\NodeId="ns=2;s=|var|B-Fortis CC-Slim S04.Application.GVL_OPC.state_light_wetmaterialprobe"
+Data%20Access%20View\DocumentSettings\Items\000\184\Status=0
+Data%20Access%20View\DocumentSettings\Items\000\184\MonitoringMode=2
+Data%20Access%20View\DocumentSettings\Items\000\184\MonitoringParameters\DiscardOldest=1
+Data%20Access%20View\DocumentSettings\Items\000\184\MonitoringParameters\QueueSize=1
+Data%20Access%20View\DocumentSettings\Items\000\184\MonitoringParameters\SamplingInterval=500
+Data%20Access%20View\DocumentSettings\Items\000\185\BrowsePath=GVL_OPC/state_loc_remote
+Data%20Access%20View\DocumentSettings\Items\000\185\DisplayName=state_loc_remote
+Data%20Access%20View\DocumentSettings\Items\000\185\EUInfo=
+Data%20Access%20View\DocumentSettings\Items\000\185\ValuePrecision=-1
+Data%20Access%20View\DocumentSettings\Items\000\185\NodeId="ns=2;s=|var|B-Fortis CC-Slim S04.Application.GVL_OPC.state_loc_remote"
+Data%20Access%20View\DocumentSettings\Items\000\185\Status=0
+Data%20Access%20View\DocumentSettings\Items\000\185\MonitoringMode=2
+Data%20Access%20View\DocumentSettings\Items\000\185\MonitoringParameters\DiscardOldest=1
+Data%20Access%20View\DocumentSettings\Items\000\185\MonitoringParameters\QueueSize=1
+Data%20Access%20View\DocumentSettings\Items\000\185\MonitoringParameters\SamplingInterval=500
+Data%20Access%20View\DocumentSettings\Items\000\186\BrowsePath=GVL_OPC/state_machine_on
+Data%20Access%20View\DocumentSettings\Items\000\186\DisplayName=state_machine_on
+Data%20Access%20View\DocumentSettings\Items\000\186\EUInfo=
+Data%20Access%20View\DocumentSettings\Items\000\186\ValuePrecision=-1
+Data%20Access%20View\DocumentSettings\Items\000\186\NodeId="ns=2;s=|var|B-Fortis CC-Slim S04.Application.GVL_OPC.state_machine_on"
+Data%20Access%20View\DocumentSettings\Items\000\186\Status=0
+Data%20Access%20View\DocumentSettings\Items\000\186\MonitoringMode=2
+Data%20Access%20View\DocumentSettings\Items\000\186\MonitoringParameters\DiscardOldest=1
+Data%20Access%20View\DocumentSettings\Items\000\186\MonitoringParameters\QueueSize=1
+Data%20Access%20View\DocumentSettings\Items\000\186\MonitoringParameters\SamplingInterval=500
+Data%20Access%20View\DocumentSettings\Items\000\187\BrowsePath=GVL_OPC/state_mp_fc_net
+Data%20Access%20View\DocumentSettings\Items\000\187\DisplayName=state_mp_fc_net
+Data%20Access%20View\DocumentSettings\Items\000\187\EUInfo=
+Data%20Access%20View\DocumentSettings\Items\000\187\ValuePrecision=-1
+Data%20Access%20View\DocumentSettings\Items\000\187\NodeId="ns=2;s=|var|B-Fortis CC-Slim S04.Application.GVL_OPC.state_mp_fc_net"
+Data%20Access%20View\DocumentSettings\Items\000\187\Status=0
+Data%20Access%20View\DocumentSettings\Items\000\187\MonitoringMode=2
+Data%20Access%20View\DocumentSettings\Items\000\187\MonitoringParameters\DiscardOldest=1
+Data%20Access%20View\DocumentSettings\Items\000\187\MonitoringParameters\QueueSize=1
+Data%20Access%20View\DocumentSettings\Items\000\187\MonitoringParameters\SamplingInterval=500
+Data%20Access%20View\DocumentSettings\Items\000\188\BrowsePath=GVL_OPC/state_relay_lock_on
+Data%20Access%20View\DocumentSettings\Items\000\188\DisplayName=state_relay_lock_on
+Data%20Access%20View\DocumentSettings\Items\000\188\EUInfo=
+Data%20Access%20View\DocumentSettings\Items\000\188\ValuePrecision=-1
+Data%20Access%20View\DocumentSettings\Items\000\188\NodeId="ns=2;s=|var|B-Fortis CC-Slim S04.Application.GVL_OPC.state_relay_lock_on"
+Data%20Access%20View\DocumentSettings\Items\000\188\Status=0
+Data%20Access%20View\DocumentSettings\Items\000\188\MonitoringMode=2
+Data%20Access%20View\DocumentSettings\Items\000\188\MonitoringParameters\DiscardOldest=1
+Data%20Access%20View\DocumentSettings\Items\000\188\MonitoringParameters\QueueSize=1
+Data%20Access%20View\DocumentSettings\Items\000\188\MonitoringParameters\SamplingInterval=500
+Data%20Access%20View\DocumentSettings\Items\000\189\BrowsePath=GVL_OPC/state_relay_rotary_switch
+Data%20Access%20View\DocumentSettings\Items\000\189\DisplayName=state_relay_rotary_switch
+Data%20Access%20View\DocumentSettings\Items\000\189\EUInfo=
+Data%20Access%20View\DocumentSettings\Items\000\189\ValuePrecision=-1
+Data%20Access%20View\DocumentSettings\Items\000\189\NodeId="ns=2;s=|var|B-Fortis CC-Slim S04.Application.GVL_OPC.state_relay_rotary_switch"
+Data%20Access%20View\DocumentSettings\Items\000\189\Status=0
+Data%20Access%20View\DocumentSettings\Items\000\189\MonitoringMode=2
+Data%20Access%20View\DocumentSettings\Items\000\189\MonitoringParameters\DiscardOldest=1
+Data%20Access%20View\DocumentSettings\Items\000\189\MonitoringParameters\QueueSize=1
+Data%20Access%20View\DocumentSettings\Items\000\189\MonitoringParameters\SamplingInterval=500
+Data%20Access%20View\DocumentSettings\Items\000\190\BrowsePath=GVL_OPC/state_remote_start_local
+Data%20Access%20View\DocumentSettings\Items\000\190\DisplayName=state_remote_start_local
+Data%20Access%20View\DocumentSettings\Items\000\190\EUInfo=
+Data%20Access%20View\DocumentSettings\Items\000\190\ValuePrecision=-1
+Data%20Access%20View\DocumentSettings\Items\000\190\NodeId="ns=2;s=|var|B-Fortis CC-Slim S04.Application.GVL_OPC.state_remote_start_local"
+Data%20Access%20View\DocumentSettings\Items\000\190\Status=0
+Data%20Access%20View\DocumentSettings\Items\000\190\MonitoringMode=2
+Data%20Access%20View\DocumentSettings\Items\000\190\MonitoringParameters\DiscardOldest=1
+Data%20Access%20View\DocumentSettings\Items\000\190\MonitoringParameters\QueueSize=1
+Data%20Access%20View\DocumentSettings\Items\000\190\MonitoringParameters\SamplingInterval=500
+Data%20Access%20View\DocumentSettings\Items\000\191\BrowsePath=GVL_OPC/state_reverse_running
+Data%20Access%20View\DocumentSettings\Items\000\191\DisplayName=state_reverse_running
+Data%20Access%20View\DocumentSettings\Items\000\191\EUInfo=
+Data%20Access%20View\DocumentSettings\Items\000\191\ValuePrecision=-1
+Data%20Access%20View\DocumentSettings\Items\000\191\NodeId="ns=2;s=|var|B-Fortis CC-Slim S04.Application.GVL_OPC.state_reverse_running"
+Data%20Access%20View\DocumentSettings\Items\000\191\Status=0
+Data%20Access%20View\DocumentSettings\Items\000\191\MonitoringMode=2
+Data%20Access%20View\DocumentSettings\Items\000\191\MonitoringParameters\DiscardOldest=1
+Data%20Access%20View\DocumentSettings\Items\000\191\MonitoringParameters\QueueSize=1
+Data%20Access%20View\DocumentSettings\Items\000\191\MonitoringParameters\SamplingInterval=500
+Data%20Access%20View\DocumentSettings\Items\000\192\BrowsePath=GVL_OPC/state_safety_mixer
+Data%20Access%20View\DocumentSettings\Items\000\192\DisplayName=state_safety_mixer
+Data%20Access%20View\DocumentSettings\Items\000\192\EUInfo=
+Data%20Access%20View\DocumentSettings\Items\000\192\ValuePrecision=-1
+Data%20Access%20View\DocumentSettings\Items\000\192\NodeId="ns=2;s=|var|B-Fortis CC-Slim S04.Application.GVL_OPC.state_safety_mixer"
+Data%20Access%20View\DocumentSettings\Items\000\192\Status=0
+Data%20Access%20View\DocumentSettings\Items\000\192\MonitoringMode=2
+Data%20Access%20View\DocumentSettings\Items\000\192\MonitoringParameters\DiscardOldest=1
+Data%20Access%20View\DocumentSettings\Items\000\192\MonitoringParameters\QueueSize=1
+Data%20Access%20View\DocumentSettings\Items\000\192\MonitoringParameters\SamplingInterval=500
+Data%20Access%20View\DocumentSettings\Items\000\193\BrowsePath=GVL_OPC/state_safety_mp
+Data%20Access%20View\DocumentSettings\Items\000\193\DisplayName=state_safety_mp
+Data%20Access%20View\DocumentSettings\Items\000\193\EUInfo=
+Data%20Access%20View\DocumentSettings\Items\000\193\ValuePrecision=-1
+Data%20Access%20View\DocumentSettings\Items\000\193\NodeId="ns=2;s=|var|B-Fortis CC-Slim S04.Application.GVL_OPC.state_safety_mp"
+Data%20Access%20View\DocumentSettings\Items\000\193\Status=0
+Data%20Access%20View\DocumentSettings\Items\000\193\MonitoringMode=2
+Data%20Access%20View\DocumentSettings\Items\000\193\MonitoringParameters\DiscardOldest=1
+Data%20Access%20View\DocumentSettings\Items\000\193\MonitoringParameters\QueueSize=1
+Data%20Access%20View\DocumentSettings\Items\000\193\MonitoringParameters\SamplingInterval=500
+Data%20Access%20View\DocumentSettings\Items\000\194\BrowsePath=GVL_OPC/state_water_pressure_ok
+Data%20Access%20View\DocumentSettings\Items\000\194\DisplayName=state_water_pressure_ok
+Data%20Access%20View\DocumentSettings\Items\000\194\EUInfo=
+Data%20Access%20View\DocumentSettings\Items\000\194\ValuePrecision=-1
+Data%20Access%20View\DocumentSettings\Items\000\194\NodeId="ns=2;s=|var|B-Fortis CC-Slim S04.Application.GVL_OPC.state_water_pressure_ok"
+Data%20Access%20View\DocumentSettings\Items\000\194\Status=0
+Data%20Access%20View\DocumentSettings\Items\000\194\MonitoringMode=2
+Data%20Access%20View\DocumentSettings\Items\000\194\MonitoringParameters\DiscardOldest=1
+Data%20Access%20View\DocumentSettings\Items\000\194\MonitoringParameters\QueueSize=1
+Data%20Access%20View\DocumentSettings\Items\000\194\MonitoringParameters\SamplingInterval=500
+Data%20Access%20View\DocumentSettings\Items\000\195\BrowsePath=GVL_OPC/state_wetmaterialprobe
+Data%20Access%20View\DocumentSettings\Items\000\195\DisplayName=state_wetmaterialprobe
+Data%20Access%20View\DocumentSettings\Items\000\195\EUInfo=
+Data%20Access%20View\DocumentSettings\Items\000\195\ValuePrecision=-1
+Data%20Access%20View\DocumentSettings\Items\000\195\NodeId="ns=2;s=|var|B-Fortis CC-Slim S04.Application.GVL_OPC.state_wetmaterialprobe"
+Data%20Access%20View\DocumentSettings\Items\000\195\Status=0
+Data%20Access%20View\DocumentSettings\Items\000\195\MonitoringMode=2
+Data%20Access%20View\DocumentSettings\Items\000\195\MonitoringParameters\DiscardOldest=1
+Data%20Access%20View\DocumentSettings\Items\000\195\MonitoringParameters\QueueSize=1
+Data%20Access%20View\DocumentSettings\Items\000\195\MonitoringParameters\SamplingInterval=500
+Data%20Access%20View\DocumentSettings\Items\000\196\BrowsePath=GVL_OPC/water_control_disable
+Data%20Access%20View\DocumentSettings\Items\000\196\DisplayName=water_control_disable
+Data%20Access%20View\DocumentSettings\Items\000\196\EUInfo=
+Data%20Access%20View\DocumentSettings\Items\000\196\ValuePrecision=-1
+Data%20Access%20View\DocumentSettings\Items\000\196\NodeId="ns=2;s=|var|B-Fortis CC-Slim S04.Application.GVL_OPC.water_control_disable"
+Data%20Access%20View\DocumentSettings\Items\000\196\Status=0
+Data%20Access%20View\DocumentSettings\Items\000\196\MonitoringMode=2
+Data%20Access%20View\DocumentSettings\Items\000\196\MonitoringParameters\DiscardOldest=1
+Data%20Access%20View\DocumentSettings\Items\000\196\MonitoringParameters\QueueSize=1
+Data%20Access%20View\DocumentSettings\Items\000\196\MonitoringParameters\SamplingInterval=500
+Data%20Access%20View\DocumentSettings\Items\000\197\BrowsePath=GVL_OPC/water_start_control
+Data%20Access%20View\DocumentSettings\Items\000\197\DisplayName=water_start_control
+Data%20Access%20View\DocumentSettings\Items\000\197\EUInfo=
+Data%20Access%20View\DocumentSettings\Items\000\197\ValuePrecision=-1
+Data%20Access%20View\DocumentSettings\Items\000\197\NodeId="ns=2;s=|var|B-Fortis CC-Slim S04.Application.GVL_OPC.water_start_control"
+Data%20Access%20View\DocumentSettings\Items\000\197\Status=0
+Data%20Access%20View\DocumentSettings\Items\000\197\MonitoringMode=2
+Data%20Access%20View\DocumentSettings\Items\000\197\MonitoringParameters\DiscardOldest=1
+Data%20Access%20View\DocumentSettings\Items\000\197\MonitoringParameters\QueueSize=1
+Data%20Access%20View\DocumentSettings\Items\000\197\MonitoringParameters\SamplingInterval=500
+
+[Attribute%20Plugin]
+Act_OnOff_Checked=true
+
+[Reference%20Plugin]
+Act_OnOff_Checked=true
+Act_ShowHierarchical_Checked=true
+Act_ShowNonHierarchical_Checked=true
+Cmb_BrowseDirection_State=0
