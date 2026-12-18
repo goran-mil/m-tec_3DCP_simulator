@@ -51,6 +51,32 @@ python3 -m venv .venv            # Windows: py -3 -m venv .venv
 Network setup (static IP 10.129.4.73), Windows firewall rules and autostart
 (systemd / Task Scheduler): see [deploy/NETWORK.md](deploy/NETWORK.md).
 
+### Standalone executable (no Python on the target PC)
+
+For a PC without Python, build one executable that contains Python and all
+packages. Build it on a PC that has the repo and Python (build on Windows for
+Windows, on Linux for Linux):
+
+```bat
+.venv\Scripts\pip install -r requirements-build.txt
+.venv\Scripts\python deploy\build_exe.py
+```
+
+The result is the folder `dist\m-tec-simulator\` with `m-tec-simulator.exe`
+and `config.yaml`. Copy the whole folder to the target PC and start
+`m-tec-simulator.exe` (double-click, or from a console to add `--no-ui` /
+`--config`). `config.yaml` and the `data` log folder are used next to the
+executable. Notes:
+
+- The first start takes a few seconds (the exe unpacks itself to a temp folder).
+- Windows SmartScreen may warn about an unknown publisher (the exe is not
+  signed): *More info → Run anyway*. Some antivirus tools are suspicious of
+  PyInstaller executables; allow it if needed.
+- Windows Defender Firewall asks for access on the first start: allow it, or
+  create the port rules in [deploy/NETWORK.md](deploy/NETWORK.md).
+- Rebuild the exe after every change to the simulator; `dist/` and `build/`
+  are not in Git.
+
 ## OPC UA interface
 
 | Item | Value |
@@ -262,7 +288,8 @@ simulator/
   config.py        config defaults + YAML loading
 config.yaml
 tests/
-deploy/            run.sh, run.ps1, run.bat, systemd unit, NETWORK.md
+deploy/            run.sh, run.ps1, run.bat, systemd unit, NETWORK.md,
+                   build_exe.py + simulator_exe.py (standalone executable)
 ```
 
 The supplier documentation (`sourceDocuments/`) is not part of the repository.

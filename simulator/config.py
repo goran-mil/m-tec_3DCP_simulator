@@ -3,13 +3,26 @@
 from __future__ import annotations
 
 import dataclasses
+import sys
 from dataclasses import dataclass, field
 from pathlib import Path
 
 import yaml
 
-# Repo root (folder that contains the simulator package and config.yaml)
-REPO_ROOT = Path(__file__).resolve().parent.parent
+
+def _base_dir() -> Path:
+    """Folder that holds config.yaml and the data folder.
+
+    From source: the repo root (folder that contains the simulator package).
+    As a packaged executable (PyInstaller sets sys.frozen): the folder of the
+    executable, so config.yaml can be edited next to it.
+    """
+    if getattr(sys, "frozen", False):
+        return Path(sys.executable).resolve().parent
+    return Path(__file__).resolve().parent.parent
+
+
+REPO_ROOT = _base_dir()
 DEFAULT_CONFIG_FILE = REPO_ROOT / "config.yaml"
 
 

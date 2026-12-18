@@ -93,6 +93,8 @@ include Public (or set the network to Private in Settings).
 5. Settings: untick "Stop the task if it runs longer than …".
 
 Run `deploy\run.bat` once by hand first, so the venv is created.
+With the standalone executable (see README), use
+`C:\path\to\m-tec-simulator\m-tec-simulator.exe` as the program instead.
 
 ## Laptop / development
 

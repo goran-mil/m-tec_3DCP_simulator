@@ -56,7 +56,7 @@ def build_panel(model: MixerModel, updaters: list[Callable[[], None]]) -> None:
                 lamps.append(_Lamp(lambda: v[lamp_tag], lamp_color))
             else:
                 ui.element("div").classes("h-5")
-            button = ui.button(icon=icon, on_click=press(key)).props("round size=lg color=grey-9")
+            button = ui.button(icon=icon, on_click=press(key)).props(f'round size=lg color=grey-9 aria-label="{label}"')
             button.tooltip(f"{label} (toggles on/off in local mode)")
             controls.append(button)
             ui.label(label).classes("text-xs font-bold text-gray-800 text-center leading-tight")
@@ -83,15 +83,15 @@ def build_panel(model: MixerModel, updaters: list[Callable[[], None]]) -> None:
                     lamps.append(_Lamp(lambda: v["state_machine_on"], GREEN, "Control ON"))
                     with ui.column().classes("items-center gap-1 bg-gray-800 rounded-xl p-2"):
                         on = ui.button("I", on_click=_feedback(model.panel_on, "On refused: error cause present"))
-                        on.props("round color=green-7 size=md").tooltip("On (dual push button)")
-                        off = ui.button("0", on_click=model.panel_off).props("round color=red-8 size=md")
+                        on.props('round color=green-7 size=md aria-label="On"').tooltip("On (dual push button)")
+                        off = ui.button("0", on_click=model.panel_off).props('round color=red-8 size=md aria-label="Off"')
                         off.tooltip("Off (dual push button)")
                         controls.extend([on, off])
                     with ui.column().classes("items-center gap-1"):
                         estop = ui.button("STOP", on_click=lambda: _toggle_estop(model)).classes(
                             "w-20 h-20 rounded-full border-8 border-yellow-400 font-bold"
                         )
-                        estop.props("round color=red-9 unelevated")
+                        estop.props('round color=red-9 unelevated aria-label="Emergency stop"')
                         estop.tooltip("Emergency stop chain (emergency_stop_ok, error 9). Click again to release.")
                         ui.label("Emergency stop").classes("text-xs font-bold text-gray-800")
 
@@ -140,8 +140,8 @@ def build_panel(model: MixerModel, updaters: list[Callable[[], None]]) -> None:
                     with ui.column().classes("items-center gap-1 w-28"):
                         lamps.append(_Lamp(lambda: v["state_light_waterset_on"], AMBER))
                         with ui.row().classes("gap-1 no-wrap bg-gray-800 rounded-full p-1"):
-                            down = ui.button(icon="remove", on_click=press("water_down")).props("round color=grey-9")
-                            up = ui.button(icon="add", on_click=press("water_up")).props("round color=grey-9")
+                            down = ui.button(icon="remove", on_click=press("water_down")).props('round color=grey-9 aria-label="Water set value down"')
+                            up = ui.button(icon="add", on_click=press("water_up")).props('round color=grey-9 aria-label="Water set value up"')
                             controls.extend([down, up])
                         ui.label("Water set value −/+").classes("text-xs font-bold text-gray-800 text-center")
                     with ui.column().classes("items-center gap-1 w-20 pt-1"):
